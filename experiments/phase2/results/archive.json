@@ -1,0 +1,63 @@
+{
+  "baseline_revision": "27a1ac4f70cf3628249ef192ba383b6a21883982",
+  "source_revision": "2dbde97fb07a95ecd01b6b1f88d9977d6163d331",
+  "source_dirty": false,
+  "command": "python -m trainllm.phase2.archive",
+  "system": "Windows",
+  "python": "3.12.4",
+  "torch": "2.7.1+cpu",
+  "cuda_runtime": null,
+  "verified": {
+    "perplexities": [
+      18.753,
+      1.327,
+      1.328
+    ],
+    "parameters": [
+      1444,
+      109056,
+      349152
+    ],
+    "targets": [
+      183328,
+      183328,
+      183328
+    ],
+    "local_accuracy": [
+      61.46,
+      95.83,
+      50.0
+    ],
+    "pythia_valid": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "pythia_accuracy": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "pythia_rank2_losses": [
+      0.008,
+      2.304
+    ],
+    "cache_48": [
+      1.045,
+      0.723
+    ],
+    "cache_8_slower": true,
+    "recall_at_1": [
+      1.0,
+      0.375
+    ],
+    "oracle_exact_citation": [
+      0,
+      0
+    ],
+    "policy_correct": [
+      2,
+      5
+    ]
+  }
+}

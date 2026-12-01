@@ -1,0 +1,3088 @@
+{
+  "baseline_revision": "27a1ac4f70cf3628249ef192ba383b6a21883982",
+  "source_revision": "2a447755256c60f156d94ab87d99db99b8f05e65",
+  "source_dirty": false,
+  "command": "python -m trainllm.phase2.cache --device cuda",
+  "system": "Windows",
+  "python": "3.12.4",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "device": "cuda",
+  "steps": 12,
+  "context": 64,
+  "seed": 1729,
+  "rows": [
+    {
+      "batch": 1,
+      "prompt": 8,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.0100000761449337,
+          "prefill_ms": 2.698400057852268,
+          "ttft_ms": 2.8390000807121396,
+          "inter_token_ms": 2.0903000100092455,
+          "tokens_per_second": 464.53470698932534,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 979947520
+        },
+        {
+          "allocation_ms": 0.0074999406933784485,
+          "prefill_ms": 2.5674999924376607,
+          "ttft_ms": 2.688799984753132,
+          "inter_token_ms": 2.6527727234431286,
+          "tokens_per_second": 376.5379227533364,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.010499963536858559,
+          "prefill_ms": 2.216799999587238,
+          "ttft_ms": 2.347799949347973,
+          "inter_token_ms": 2.333599999970333,
+          "tokens_per_second": 428.3052682202596,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.011299969628453255,
+          "prefill_ms": 3.025099984370172,
+          "ttft_ms": 3.170899930410087,
+          "inter_token_ms": 2.283736364915967,
+          "tokens_per_second": 424.148169925996,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.005999929271638393,
+          "prefill_ms": 1.8948999932035804,
+          "ttft_ms": 2.05479993019253,
+          "inter_token_ms": 2.5166363709352235,
+          "tokens_per_second": 403.5268243034469,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 1.8132999539375305,
+          "ttft_ms": 1.8987999064847827,
+          "inter_token_ms": 2.4630000116303563,
+          "tokens_per_second": 413.91013961719347,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.008899951353669167,
+          "prefill_ms": 2.5897000450640917,
+          "ttft_ms": 2.711900044232607,
+          "inter_token_ms": 2.460363627919419,
+          "tokens_per_second": 403.0104890064779,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.008500064723193645,
+          "prefill_ms": 2.4148999946191907,
+          "ttft_ms": 2.507000113837421,
+          "inter_token_ms": 2.559354549951174,
+          "tokens_per_second": 391.39070695226553,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.008899951353669167,
+          "prefill_ms": 2.2815000265836716,
+          "ttft_ms": 2.4070999352261424,
+          "inter_token_ms": 2.4752727265215735,
+          "tokens_per_second": 404.92524167538977,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.007100054062902927,
+          "prefill_ms": 2.015499980188906,
+          "ttft_ms": 2.135900082066655,
+          "inter_token_ms": 2.884054535322569,
+          "tokens_per_second": 354.39523959817296,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        },
+        {
+          "allocation_ms": 0.006500049494206905,
+          "prefill_ms": 1.905200071632862,
+          "ttft_ms": 1.9921001512557268,
+          "inter_token_ms": 2.303636357696219,
+          "tokens_per_second": 439.044199394847,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1028628480
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.008500064723193645,
+        "prefill_ms": 2.2815000265836716,
+        "ttft_ms": 2.4070999352261424,
+        "inter_token_ms": 2.4630000116303563,
+        "tokens_per_second": 404.92524167538977,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1028628480
+      },
+      "peak_gpu_allocated_bytes": 10089472
+    },
+    {
+      "batch": 1,
+      "prompt": 8,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.005200039595365524,
+          "prefill_ms": 1.7707000952214003,
+          "ttft_ms": 1.8566000508144498,
+          "inter_token_ms": 1.9364545481618156,
+          "tokens_per_second": 518.1884115036491,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009200070053339005,
+          "prefill_ms": 1.8044000025838614,
+          "ttft_ms": 1.898100133985281,
+          "inter_token_ms": 2.1679909074340356,
+          "tokens_per_second": 466.0918179929063,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 1.7018999205902219,
+          "ttft_ms": 1.7868998693302274,
+          "inter_token_ms": 2.0169454563239757,
+          "tokens_per_second": 500.556871837206,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009100069291889668,
+          "prefill_ms": 2.4102000752463937,
+          "ttft_ms": 2.503100084140897,
+          "inter_token_ms": 2.0169545473022894,
+          "tokens_per_second": 486.0346036074246,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006299931555986404,
+          "prefill_ms": 1.7352999420836568,
+          "ttft_ms": 1.820499892346561,
+          "inter_token_ms": 2.222645466893234,
+          "tokens_per_second": 456.80177799170593,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 4.4278999557718635,
+          "ttft_ms": 4.609999945387244,
+          "inter_token_ms": 2.2676454497162593,
+          "tokens_per_second": 406.0350355363127,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005999929271638393,
+          "prefill_ms": 1.8974000122398138,
+          "ttft_ms": 2.3262999020516872,
+          "inter_token_ms": 2.454772729172625,
+          "tokens_per_second": 409.1541430786495,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009499955922365189,
+          "prefill_ms": 1.9818999571725726,
+          "ttft_ms": 2.072199946269393,
+          "inter_token_ms": 2.2646636299958285,
+          "tokens_per_second": 444.7162175049721,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010200077667832375,
+          "prefill_ms": 2.8228999581187963,
+          "ttft_ms": 2.9412000440061092,
+          "inter_token_ms": 2.341036367314783,
+          "tokens_per_second": 418.2263010209238,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 2.433300018310547,
+          "ttft_ms": 2.5362998712807894,
+          "inter_token_ms": 2.0488272738558324,
+          "tokens_per_second": 478.59484775351564,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 1.722700078971684,
+          "ttft_ms": 1.8075000261887908,
+          "inter_token_ms": 2.0575272766026584,
+          "tokens_per_second": 490.99233504543207,
+          "live_bytes": 19456,
+          "storage_bytes": 19456,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006199930794537067,
+        "prefill_ms": 1.8974000122398138,
+        "ttft_ms": 2.072199946269393,
+        "inter_token_ms": 2.1679909074340356,
+        "tokens_per_second": 466.0918179929063,
+        "live_bytes": 19456,
+        "storage_bytes": 19456,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10054656
+    },
+    {
+      "batch": 1,
+      "prompt": 8,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.033100019209086895,
+          "prefill_ms": 2.373599912971258,
+          "ttft_ms": 2.4874999653548002,
+          "inter_token_ms": 2.99847273113714,
+          "tokens_per_second": 338.3073916595887,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024900073185563087,
+          "prefill_ms": 2.116000046953559,
+          "ttft_ms": 2.2229000460356474,
+          "inter_token_ms": 2.842172736894678,
+          "tokens_per_second": 358.35015425704506,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.026099965907633305,
+          "prefill_ms": 1.9467000383883715,
+          "ttft_ms": 2.05479993019253,
+          "inter_token_ms": 2.092854543165727,
+          "tokens_per_second": 478.54140760777165,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024799956008791924,
+          "prefill_ms": 2.086699940264225,
+          "ttft_ms": 2.1929999347776175,
+          "inter_token_ms": 1.9972363846715202,
+          "tokens_per_second": 496.63529245515485,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03220001235604286,
+          "prefill_ms": 2.253000042401254,
+          "ttft_ms": 2.503500087186694,
+          "inter_token_ms": 2.116136358712207,
+          "tokens_per_second": 465.4590584007637,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.029499991796910763,
+          "prefill_ms": 1.901300041936338,
+          "ttft_ms": 2.0103000570088625,
+          "inter_token_ms": 2.0281818102706564,
+          "tokens_per_second": 493.41496670720824,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.023499946109950542,
+          "prefill_ms": 2.417700015939772,
+          "ttft_ms": 2.5670998729765415,
+          "inter_token_ms": 3.3684636423872276,
+          "tokens_per_second": 302.8758062403504,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024399952962994576,
+          "prefill_ms": 1.8838000250980258,
+          "ttft_ms": 1.9885998917743564,
+          "inter_token_ms": 2.2051818245513872,
+          "tokens_per_second": 457.2194965040872,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024499953724443913,
+          "prefill_ms": 1.9687999738380313,
+          "ttft_ms": 2.074299962259829,
+          "inter_token_ms": 2.4116545471108775,
+          "tokens_per_second": 419.5437464623621,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.039199949242174625,
+          "prefill_ms": 2.900100080296397,
+          "ttft_ms": 3.046700032427907,
+          "inter_token_ms": 2.8159818082878534,
+          "tokens_per_second": 352.7077677110408,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03060000017285347,
+          "prefill_ms": 2.7486999751999974,
+          "ttft_ms": 2.8918999014422297,
+          "inter_token_ms": 2.2741545584391463,
+          "tokens_per_second": 429.9903961989961,
+          "live_bytes": 19456,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.026099965907633305,
+        "prefill_ms": 2.116000046953559,
+        "ttft_ms": 2.2229000460356474,
+        "inter_token_ms": 2.2741545584391463,
+        "tokens_per_second": 429.9903961989961,
+        "live_bytes": 19456,
+        "storage_bytes": 65536,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10099712
+    },
+    {
+      "batch": 1,
+      "prompt": 24,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.005300040356814861,
+          "prefill_ms": 1.9991000881418586,
+          "ttft_ms": 2.077900106087327,
+          "inter_token_ms": 2.1004272751848805,
+          "tokens_per_second": 476.5194990416097,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005899928510189056,
+          "prefill_ms": 2.677600015886128,
+          "ttft_ms": 2.804699935950339,
+          "inter_token_ms": 2.233954538083212,
+          "tokens_per_second": 438.304931062418,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 1.94540002848953,
+          "ttft_ms": 2.0302000921219587,
+          "inter_token_ms": 2.616972736590965,
+          "tokens_per_second": 389.3967246612932,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 1.8985000206157565,
+          "ttft_ms": 1.9830998498946428,
+          "inter_token_ms": 2.5800545594062316,
+          "tokens_per_second": 395.2087525127319,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.6856999611482024,
+          "ttft_ms": 2.7873999206349254,
+          "inter_token_ms": 2.3749363714490426,
+          "tokens_per_second": 415.05687999222647,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 1.9275000086054206,
+          "ttft_ms": 2.007300150580704,
+          "inter_token_ms": 2.230672716078433,
+          "tokens_per_second": 452.0676439211479,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010499963536858559,
+          "prefill_ms": 2.0711999386548996,
+          "ttft_ms": 2.1740999072790146,
+          "inter_token_ms": 4.023281815038486,
+          "tokens_per_second": 258.4524734526319,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.008300063200294971,
+          "prefill_ms": 2.052700030617416,
+          "ttft_ms": 2.1410001209005713,
+          "inter_token_ms": 2.143299990248951,
+          "tokens_per_second": 466.6119691272359,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 1.9374999683350325,
+          "ttft_ms": 2.0219000289216638,
+          "inter_token_ms": 2.6513363594527948,
+          "tokens_per_second": 384.7806431794047,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005899928510189056,
+          "prefill_ms": 1.9496000604704022,
+          "ttft_ms": 2.0344998920336366,
+          "inter_token_ms": 2.8830545488744974,
+          "tokens_per_second": 355.5755738845635,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010100076906383038,
+          "prefill_ms": 2.8089999686926603,
+          "ttft_ms": 2.9405001550912857,
+          "inter_token_ms": 2.2014272822575136,
+          "tokens_per_second": 441.8880360706845,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.00609993003308773,
+        "prefill_ms": 1.9991000881418586,
+        "ttft_ms": 2.077900106087327,
+        "inter_token_ms": 2.3749363714490426,
+        "tokens_per_second": 415.05687999222647,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10153472
+    },
+    {
+      "batch": 1,
+      "prompt": 24,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.013200100511312485,
+          "prefill_ms": 2.1386999869719148,
+          "ttft_ms": 2.2328001214191318,
+          "inter_token_ms": 2.0412272794849495,
+          "tokens_per_second": 486.09957364385394,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005999929271638393,
+          "prefill_ms": 1.9247999880462885,
+          "ttft_ms": 2.0098999375477433,
+          "inter_token_ms": 1.968981814570725,
+          "tokens_per_second": 506.9986966670002,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.207400044426322,
+          "ttft_ms": 2.328299917280674,
+          "inter_token_ms": 2.085954554124989,
+          "tokens_per_second": 474.7999902662497,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.01079996582120657,
+          "prefill_ms": 2.4130999809131026,
+          "ttft_ms": 2.5147999403998256,
+          "inter_token_ms": 1.9892818103967742,
+          "tokens_per_second": 491.86577275950833,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 2.5886999210342765,
+          "ttft_ms": 2.703899866901338,
+          "inter_token_ms": 2.167063648812473,
+          "tokens_per_second": 452.12044482113055,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 1.955999992787838,
+          "ttft_ms": 2.040600054897368,
+          "inter_token_ms": 1.9537090874192389,
+          "tokens_per_second": 509.9569082834478,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006400048732757568,
+          "prefill_ms": 2.0188000053167343,
+          "ttft_ms": 2.104800078086555,
+          "inter_token_ms": 2.74793636477129,
+          "tokens_per_second": 371.14817677740797,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 1.9266000017523766,
+          "ttft_ms": 2.01070006005466,
+          "inter_token_ms": 3.360527281818742,
+          "tokens_per_second": 307.8778225525848,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009400071576237679,
+          "prefill_ms": 2.9929999727755785,
+          "ttft_ms": 3.1102000502869487,
+          "inter_token_ms": 2.111645457758145,
+          "tokens_per_second": 455.6102694930071,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00800006091594696,
+          "prefill_ms": 2.2377000423148274,
+          "ttft_ms": 2.3267001379281282,
+          "inter_token_ms": 2.6400181761180814,
+          "tokens_per_second": 382.56888539257886,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.007899943739175797,
+          "prefill_ms": 2.898799953982234,
+          "ttft_ms": 3.0210999539121985,
+          "inter_token_ms": 2.3227999918162823,
+          "tokens_per_second": 419.99307211507494,
+          "live_bytes": 35840,
+          "storage_bytes": 35840,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006400048732757568,
+        "prefill_ms": 2.207400044426322,
+        "ttft_ms": 2.3267001379281282,
+        "inter_token_ms": 2.111645457758145,
+        "tokens_per_second": 455.6102694930071,
+        "live_bytes": 35840,
+        "storage_bytes": 35840,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10102784
+    },
+    {
+      "batch": 1,
+      "prompt": 24,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.024600070901215076,
+          "prefill_ms": 2.688900101929903,
+          "ttft_ms": 2.809900091961026,
+          "inter_token_ms": 2.1674363683401183,
+          "tokens_per_second": 450.25270190260426,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02459995448589325,
+          "prefill_ms": 2.0908000878989697,
+          "ttft_ms": 2.196699962951243,
+          "inter_token_ms": 2.0390363642945886,
+          "tokens_per_second": 487.28787808565767,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02380006480962038,
+          "prefill_ms": 2.0399000495672226,
+          "ttft_ms": 2.4856000673025846,
+          "inter_token_ms": 2.129854560321705,
+          "tokens_per_second": 463.0701510034833,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024099950678646564,
+          "prefill_ms": 2.0403999369591475,
+          "ttft_ms": 2.143999910913408,
+          "inter_token_ms": 2.004709094762802,
+          "tokens_per_second": 495.95384418613753,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03799994010478258,
+          "prefill_ms": 3.1911999685689807,
+          "ttft_ms": 3.3140999730676413,
+          "inter_token_ms": 2.055627262135121,
+          "tokens_per_second": 462.8558229728778,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02580008003860712,
+          "prefill_ms": 2.0749999675899744,
+          "ttft_ms": 2.1810000762343407,
+          "inter_token_ms": 2.1944454638287425,
+          "tokens_per_second": 455.92878083445873,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02459995448589325,
+          "prefill_ms": 2.126700012013316,
+          "ttft_ms": 2.2310998756438494,
+          "inter_token_ms": 2.0541545448147436,
+          "tokens_per_second": 483.34864193166646,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02929999027401209,
+          "prefill_ms": 2.6877999771386385,
+          "ttft_ms": 2.81510001514107,
+          "inter_token_ms": 2.0503909115425567,
+          "tokens_per_second": 473.01079174445977,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024799956008791924,
+          "prefill_ms": 2.1009999327361584,
+          "ttft_ms": 2.206699922680855,
+          "inter_token_ms": 2.2687727204439314,
+          "tokens_per_second": 441.774167526,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03220001235604286,
+          "prefill_ms": 3.016800037585199,
+          "ttft_ms": 3.153200028464198,
+          "inter_token_ms": 2.3881454571065577,
+          "tokens_per_second": 407.8469750296043,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024099950678646564,
+          "prefill_ms": 2.413799986243248,
+          "ttft_ms": 2.5212999898940325,
+          "inter_token_ms": 2.1101090824231505,
+          "tokens_per_second": 466.3363469636882,
+          "live_bytes": 35840,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.024600070901215076,
+        "prefill_ms": 2.126700012013316,
+        "ttft_ms": 2.4856000673025846,
+        "inter_token_ms": 2.1101090824231505,
+        "tokens_per_second": 463.0701510034833,
+        "live_bytes": 35840,
+        "storage_bytes": 65536,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10152960
+    },
+    {
+      "batch": 1,
+      "prompt": 48,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.005400041118264198,
+          "prefill_ms": 1.8588999519124627,
+          "ttft_ms": 1.9512999569997191,
+          "inter_token_ms": 2.180063641968776,
+          "tokens_per_second": 462.7487271080843,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00970007386058569,
+          "prefill_ms": 2.7905000606551766,
+          "ttft_ms": 2.912400057539344,
+          "inter_token_ms": 2.5186636379327285,
+          "tokens_per_second": 391.9301570883468,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 4.830899997614324,
+          "ttft_ms": 5.067000049166381,
+          "inter_token_ms": 3.2743454529819163,
+          "tokens_per_second": 292.07882211092624,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005900044925510883,
+          "prefill_ms": 2.227800083346665,
+          "ttft_ms": 2.3357000900432467,
+          "inter_token_ms": 3.365481822666797,
+          "tokens_per_second": 304.9090343912589,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005999929271638393,
+          "prefill_ms": 2.1291000302881002,
+          "ttft_ms": 2.2379999281838536,
+          "inter_token_ms": 2.1174727219410916,
+          "tokens_per_second": 470.03157285576543,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00800006091594696,
+          "prefill_ms": 2.161300042644143,
+          "ttft_ms": 2.2523001534864306,
+          "inter_token_ms": 2.4512363597750664,
+          "tokens_per_second": 410.7352487653433,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 2.6700999587774277,
+          "ttft_ms": 2.8128999983891845,
+          "inter_token_ms": 2.619827261448584,
+          "tokens_per_second": 379.37466560268217,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 2.602200023829937,
+          "ttft_ms": 2.7228998951613903,
+          "inter_token_ms": 3.004690907387571,
+          "tokens_per_second": 335.4344586633335,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009699957445263863,
+          "prefill_ms": 2.4486000183969736,
+          "ttft_ms": 2.586200018413365,
+          "inter_token_ms": 2.200945449823683,
+          "tokens_per_second": 447.818007322332,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005799927748739719,
+          "prefill_ms": 1.8985000206157565,
+          "ttft_ms": 2.071599941700697,
+          "inter_token_ms": 3.743636358359998,
+          "tokens_per_second": 277.44638423267406,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005800044164061546,
+          "prefill_ms": 1.8657000036910176,
+          "ttft_ms": 1.951300073415041,
+          "inter_token_ms": 2.5091545486992057,
+          "tokens_per_second": 406.06388588575635,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006100046448409557,
+        "prefill_ms": 2.227800083346665,
+        "ttft_ms": 2.3357000900432467,
+        "inter_token_ms": 2.5186636379327285,
+        "tokens_per_second": 391.9301570883468,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10249216
+    },
+    {
+      "batch": 1,
+      "prompt": 48,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.00870006624609232,
+          "prefill_ms": 2.2773999953642488,
+          "ttft_ms": 2.366500091738999,
+          "inter_token_ms": 2.0254727198996325,
+          "tokens_per_second": 486.8805963809372,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.0461000967770815,
+          "ttft_ms": 2.130500157363713,
+          "inter_token_ms": 2.1028181707317177,
+          "tokens_per_second": 475.03117325487034,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009299954399466515,
+          "prefill_ms": 2.2760999854654074,
+          "ttft_ms": 2.3654999677091837,
+          "inter_token_ms": 1.9563545409420675,
+          "tokens_per_second": 502.39895673342625,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005900044925510883,
+          "prefill_ms": 2.044699969701469,
+          "ttft_ms": 2.153199980966747,
+          "inter_token_ms": 2.2962727287614886,
+          "tokens_per_second": 437.76128881166335,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010499963536858559,
+          "prefill_ms": 2.869600080884993,
+          "ttft_ms": 2.9866000404581428,
+          "inter_token_ms": 2.075290900062431,
+          "tokens_per_second": 464.8496222073686,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.2869999520480633,
+          "ttft_ms": 2.372700022533536,
+          "inter_token_ms": 2.0476181737401267,
+          "tokens_per_second": 481.9954624934582,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010699965059757233,
+          "prefill_ms": 2.652699942700565,
+          "ttft_ms": 2.790299942716956,
+          "inter_token_ms": 2.0936636508188466,
+          "tokens_per_second": 464.74520161127685,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.4034000234678388,
+          "ttft_ms": 2.5337000843137503,
+          "inter_token_ms": 2.696727264926515,
+          "tokens_per_second": 372.6974287156234,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.007300055585801601,
+          "prefill_ms": 2.9633999802172184,
+          "ttft_ms": 3.1087000388652086,
+          "inter_token_ms": 2.7553000042892317,
+          "tokens_per_second": 359.0986614328254,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010899966582655907,
+          "prefill_ms": 2.8837000718340278,
+          "ttft_ms": 3.006799961440265,
+          "inter_token_ms": 2.7632090919227763,
+          "tokens_per_second": 359.258849289326,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.04239997360855341,
+          "prefill_ms": 2.8708999743685126,
+          "ttft_ms": 2.994599868543446,
+          "inter_token_ms": 2.15452727438374,
+          "tokens_per_second": 449.5324881212163,
+          "live_bytes": 60416,
+          "storage_bytes": 60416,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.00870006624609232,
+        "prefill_ms": 2.4034000234678388,
+        "ttft_ms": 2.5337000843137503,
+        "inter_token_ms": 2.1028181707317177,
+        "tokens_per_second": 464.74520161127685,
+        "live_bytes": 60416,
+        "storage_bytes": 60416,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10194944
+    },
+    {
+      "batch": 1,
+      "prompt": 48,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.024699955247342587,
+          "prefill_ms": 2.112699905410409,
+          "ttft_ms": 2.2264999570325017,
+          "inter_token_ms": 3.036663624119352,
+          "tokens_per_second": 336.7967280151305,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0467000063508749,
+          "prefill_ms": 2.4887999752536416,
+          "ttft_ms": 2.6274999836459756,
+          "inter_token_ms": 3.4116272687573326,
+          "tokens_per_second": 298.83901089112106,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03439991269260645,
+          "prefill_ms": 3.0662999488413334,
+          "ttft_ms": 3.2091998727992177,
+          "inter_token_ms": 2.835127271034501,
+          "tokens_per_second": 348.88183520201403,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.035100034438073635,
+          "prefill_ms": 2.9667000053450465,
+          "ttft_ms": 3.100600093603134,
+          "inter_token_ms": 2.700709081678228,
+          "tokens_per_second": 365.7599883841578,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02529995981603861,
+          "prefill_ms": 2.3293999256566167,
+          "ttft_ms": 2.438299939967692,
+          "inter_token_ms": 2.7708454502069135,
+          "tokens_per_second": 364.546626706752,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03400002606213093,
+          "prefill_ms": 3.106400021351874,
+          "ttft_ms": 3.2495000632479787,
+          "inter_token_ms": 2.824027271179313,
+          "tokens_per_second": 349.71352586528144,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03279990050941706,
+          "prefill_ms": 3.0675999587401748,
+          "ttft_ms": 3.2109998865053058,
+          "inter_token_ms": 2.710763650776988,
+          "tokens_per_second": 363.31268456683966,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0350000336766243,
+          "prefill_ms": 3.4495999570935965,
+          "ttft_ms": 3.6218001041561365,
+          "inter_token_ms": 3.0860818435691972,
+          "tokens_per_second": 319.41482876785267,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.030499999411404133,
+          "prefill_ms": 2.5726999156177044,
+          "ttft_ms": 2.7119999285787344,
+          "inter_token_ms": 2.310963633300906,
+          "tokens_per_second": 426.5514045923723,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.031000003218650818,
+          "prefill_ms": 2.9340999899432063,
+          "ttft_ms": 3.049899940378964,
+          "inter_token_ms": 2.384363631294532,
+          "tokens_per_second": 409.86546327744685,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.037100049667060375,
+          "prefill_ms": 5.373100051656365,
+          "ttft_ms": 5.594300106167793,
+          "inter_token_ms": 3.0984727200120687,
+          "tokens_per_second": 302.43840947755535,
+          "live_bytes": 60416,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.03400002606213093,
+        "prefill_ms": 2.9667000053450465,
+        "ttft_ms": 3.100600093603134,
+        "inter_token_ms": 2.824027271179313,
+        "tokens_per_second": 349.71352586528144,
+        "live_bytes": 60416,
+        "storage_bytes": 65536,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10248192
+    },
+    {
+      "batch": 1,
+      "prompt": 60,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.005100038833916187,
+          "prefill_ms": 5.342600052244961,
+          "ttft_ms": 5.524500040337443,
+          "inter_token_ms": 2.7613545429300177,
+          "tokens_per_second": 334.26742496529323,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010399962775409222,
+          "prefill_ms": 3.105200012214482,
+          "ttft_ms": 3.2250999938696623,
+          "inter_token_ms": 2.4644909003241495,
+          "tokens_per_second": 395.58918197344553,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.4950000224635005,
+          "ttft_ms": 2.6111999759450555,
+          "inter_token_ms": 2.7453000022267755,
+          "tokens_per_second": 365.7477255014317,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00879995059221983,
+          "prefill_ms": 2.973100054077804,
+          "ttft_ms": 3.082999959588051,
+          "inter_token_ms": 3.2742999980903487,
+          "tokens_per_second": 306.90301657146887,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006499933078885078,
+          "prefill_ms": 5.024500074796379,
+          "ttft_ms": 5.204999935813248,
+          "inter_token_ms": 3.1154000052166255,
+          "tokens_per_second": 303.99448761902244,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010100076906383038,
+          "prefill_ms": 3.0607000226154923,
+          "ttft_ms": 3.3359001390635967,
+          "inter_token_ms": 3.167781809514219,
+          "tokens_per_second": 314.28833299528077,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 2.7982000028714538,
+          "ttft_ms": 2.9154999647289515,
+          "inter_token_ms": 3.7234636468135496,
+          "tokens_per_second": 273.5130004879251,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 4.760100040584803,
+          "ttft_ms": 4.951699986122549,
+          "inter_token_ms": 4.143554547970945,
+          "tokens_per_second": 237.47892368064808,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005900044925510883,
+          "prefill_ms": 2.3062999825924635,
+          "ttft_ms": 2.3941000690683722,
+          "inter_token_ms": 3.698390908539295,
+          "tokens_per_second": 278.5748108581408,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.011199968867003918,
+          "prefill_ms": 5.1296999445185065,
+          "ttft_ms": 5.309099913574755,
+          "inter_token_ms": 4.181054547767747,
+          "tokens_per_second": 233.91493711127018,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 4.647599998861551,
+          "ttft_ms": 4.8284000949934125,
+          "inter_token_ms": 3.202054533176124,
+          "tokens_per_second": 299.6179873662445,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006499933078885078,
+        "prefill_ms": 3.105200012214482,
+        "ttft_ms": 3.3359001390635967,
+        "inter_token_ms": 3.202054533176124,
+        "tokens_per_second": 303.99448761902244,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10268672
+    },
+    {
+      "batch": 1,
+      "prompt": 60,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.0071999384090304375,
+          "prefill_ms": 2.04299995675683,
+          "ttft_ms": 2.130499924533069,
+          "inter_token_ms": 2.224699996242469,
+          "tokens_per_second": 451.09051329165516,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.007400056347250938,
+          "prefill_ms": 2.6973000494763255,
+          "ttft_ms": 2.7857001405209303,
+          "inter_token_ms": 2.060063659552146,
+          "tokens_per_second": 471.5794695299036,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.069300040602684,
+          "ttft_ms": 2.1558001171797514,
+          "inter_token_ms": 2.3106090957298875,
+          "tokens_per_second": 435.2162453866167,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009800074622035027,
+          "prefill_ms": 2.0665000192821026,
+          "ttft_ms": 2.157200127840042,
+          "inter_token_ms": 2.1331181792034344,
+          "tokens_per_second": 468.3566517805844,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010599964298307896,
+          "prefill_ms": 2.3409000132232904,
+          "ttft_ms": 2.4305999977514148,
+          "inter_token_ms": 2.2601272741501983,
+          "tokens_per_second": 439.68928602178596,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 2.4018000112846494,
+          "ttft_ms": 2.5058998726308346,
+          "inter_token_ms": 2.3948818297040733,
+          "tokens_per_second": 415.9503078122297,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010800082236528397,
+          "prefill_ms": 2.4004000006243587,
+          "ttft_ms": 2.5565000250935555,
+          "inter_token_ms": 2.248818181793798,
+          "tokens_per_second": 439.6651213323746,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.008299946784973145,
+          "prefill_ms": 2.1201999625191092,
+          "ttft_ms": 2.2100999485701323,
+          "inter_token_ms": 2.218736356801607,
+          "tokens_per_second": 450.85324190092933,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010599964298307896,
+          "prefill_ms": 2.4962000316008925,
+          "ttft_ms": 2.587699913419783,
+          "inter_token_ms": 2.191363632763651,
+          "tokens_per_second": 449.56111808568056,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.002199995331466,
+          "ttft_ms": 2.0887000719085336,
+          "inter_token_ms": 2.691709087230265,
+          "tokens_per_second": 378.57875189200837,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005700043402612209,
+          "prefill_ms": 2.1097999997437,
+          "ttft_ms": 2.258499967865646,
+          "inter_token_ms": 2.6822545544498344,
+          "tokens_per_second": 377.79449788775423,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.007400056347250938,
+        "prefill_ms": 2.1201999625191092,
+        "ttft_ms": 2.258499967865646,
+        "inter_token_ms": 2.248818181793798,
+        "tokens_per_second": 439.68928602178596,
+        "live_bytes": 65536,
+        "storage_bytes": 65536,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10268672
+    },
+    {
+      "batch": 1,
+      "prompt": 60,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.023499946109950542,
+          "prefill_ms": 2.1578000159934163,
+          "ttft_ms": 2.262699883431196,
+          "inter_token_ms": 2.929509088227695,
+          "tokens_per_second": 347.9541759089182,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02420006785541773,
+          "prefill_ms": 2.0754000870510936,
+          "ttft_ms": 2.178500173613429,
+          "inter_token_ms": 2.303890905088999,
+          "tokens_per_second": 436.0259124203561,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02950010821223259,
+          "prefill_ms": 2.3237999994307756,
+          "ttft_ms": 2.436000155285001,
+          "inter_token_ms": 2.9530727346851067,
+          "tokens_per_second": 343.64457753531485,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0385999446734786,
+          "prefill_ms": 3.0901000136509538,
+          "ttft_ms": 3.238899866119027,
+          "inter_token_ms": 3.5715727347203274,
+          "tokens_per_second": 282.17898647566153,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024499953724443913,
+          "prefill_ms": 2.1895000245422125,
+          "ttft_ms": 2.2961999056860805,
+          "inter_token_ms": 3.1900727295909417,
+          "tokens_per_second": 320.96718169649597,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.040400074794888496,
+          "prefill_ms": 3.1597999623045325,
+          "ttft_ms": 3.3053001388907433,
+          "inter_token_ms": 4.295263629914685,
+          "tokens_per_second": 237.373697092764,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024699955247342587,
+          "prefill_ms": 5.312699940986931,
+          "ttft_ms": 5.541699938476086,
+          "inter_token_ms": 3.595936366102912,
+          "tokens_per_second": 266.09308843496115,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02680008765310049,
+          "prefill_ms": 4.756600013934076,
+          "ttft_ms": 5.093800136819482,
+          "inter_token_ms": 2.810681810263883,
+          "tokens_per_second": 333.22873607537457,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.027699978090822697,
+          "prefill_ms": 2.536199986934662,
+          "ttft_ms": 2.6464000111445785,
+          "inter_token_ms": 4.142799996770918,
+          "tokens_per_second": 248.87384597335347,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.026399968191981316,
+          "prefill_ms": 5.096399923786521,
+          "ttft_ms": 5.292499903589487,
+          "inter_token_ms": 3.5793545592406932,
+          "tokens_per_second": 268.6643349250148,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024700071662664413,
+          "prefill_ms": 2.381899976171553,
+          "ttft_ms": 2.488400088623166,
+          "inter_token_ms": 2.1683272842148487,
+          "tokens_per_second": 455.5808618852036,
+          "live_bytes": 65536,
+          "storage_bytes": 65536,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.026399968191981316,
+        "prefill_ms": 2.536199986934662,
+        "ttft_ms": 2.6464000111445785,
+        "inter_token_ms": 3.1900727295909417,
+        "tokens_per_second": 320.96718169649597,
+        "live_bytes": 65536,
+        "storage_bytes": 65536,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10334208
+    },
+    {
+      "batch": 4,
+      "prompt": 8,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.005300040356814861,
+          "prefill_ms": 4.38249995931983,
+          "ttft_ms": 4.472199943847954,
+          "inter_token_ms": 3.6801727255806327,
+          "tokens_per_second": 1067.755779335608,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009300070814788342,
+          "prefill_ms": 3.0544999754056334,
+          "ttft_ms": 3.244000021368265,
+          "inter_token_ms": 2.851672724566676,
+          "tokens_per_second": 1386.7862387943812,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 2.1086999913677573,
+          "ttft_ms": 2.2290998604148626,
+          "inter_token_ms": 2.97208183275705,
+          "tokens_per_second": 1374.4917235980104,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010900082997977734,
+          "prefill_ms": 3.084499971009791,
+          "ttft_ms": 3.205000073648989,
+          "inter_token_ms": 2.313099992038174,
+          "tokens_per_second": 1675.4453027613708,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 3.13660001847893,
+          "ttft_ms": 3.2403001096099615,
+          "inter_token_ms": 2.3040272803469137,
+          "tokens_per_second": 1679.2258655077922,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 2.137600095011294,
+          "ttft_ms": 2.231400110758841,
+          "inter_token_ms": 2.3446181916039097,
+          "tokens_per_second": 1712.9275940466289,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.0457999780774117,
+          "ttft_ms": 2.1316000493243337,
+          "inter_token_ms": 2.587990909391506,
+          "tokens_per_second": 1568.6530798686376,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010100076906383038,
+          "prefill_ms": 2.7441000565886497,
+          "ttft_ms": 2.856900100596249,
+          "inter_token_ms": 2.818590929647061,
+          "tokens_per_second": 1417.5432656909898,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.01079996582120657,
+          "prefill_ms": 2.747999969869852,
+          "ttft_ms": 2.8646000428125262,
+          "inter_token_ms": 2.950427259995856,
+          "tokens_per_second": 1359.030335599592,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.011100084520876408,
+          "prefill_ms": 2.7806999860331416,
+          "ttft_ms": 2.881100052036345,
+          "inter_token_ms": 2.289845470593057,
+          "tokens_per_second": 1710.0472261306495,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.470600069500506,
+          "ttft_ms": 2.6222000597044826,
+          "inter_token_ms": 2.2751999997787853,
+          "tokens_per_second": 1736.0232012476222,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006200047209858894,
+        "prefill_ms": 2.747999969869852,
+        "ttft_ms": 2.8646000428125262,
+        "inter_token_ms": 2.587990909391506,
+        "tokens_per_second": 1568.6530798686376,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10316288
+    },
+    {
+      "batch": 4,
+      "prompt": 8,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.005299923941493034,
+          "prefill_ms": 2.0641000010073185,
+          "ttft_ms": 2.148499945178628,
+          "inter_token_ms": 2.1366454470394687,
+          "tokens_per_second": 1871.2283154689317,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010699965059757233,
+          "prefill_ms": 2.6560999685898423,
+          "ttft_ms": 2.7512998785823584,
+          "inter_token_ms": 2.161663650027053,
+          "tokens_per_second": 1809.2997990074305,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006399932317435741,
+          "prefill_ms": 3.390299971215427,
+          "ttft_ms": 3.5589998587965965,
+          "inter_token_ms": 4.0163727244362235,
+          "tokens_per_second": 1005.4651255123612,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009600073099136353,
+          "prefill_ms": 3.0977000715211034,
+          "ttft_ms": 3.213500138372183,
+          "inter_token_ms": 2.3646545384756545,
+          "tokens_per_second": 1642.4462834115702,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 2.1946000633761287,
+          "ttft_ms": 2.2830000380054116,
+          "inter_token_ms": 2.0257636629553004,
+          "tokens_per_second": 1953.888211305407,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006500049494206905,
+          "prefill_ms": 2.1756000351160765,
+          "ttft_ms": 2.3105000145733356,
+          "inter_token_ms": 2.746809094043618,
+          "tokens_per_second": 1475.7697039116774,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009199953638017178,
+          "prefill_ms": 2.5110000278800726,
+          "ttft_ms": 2.6042000390589237,
+          "inter_token_ms": 2.5344090853733094,
+          "tokens_per_second": 1574.6636628114395,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0066999346017837524,
+          "prefill_ms": 2.646900014951825,
+          "ttft_ms": 2.7747999411076307,
+          "inter_token_ms": 2.377672745338218,
+          "tokens_per_second": 1659.223198982139,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0072999391704797745,
+          "prefill_ms": 3.003000048920512,
+          "ttft_ms": 3.2272000098600984,
+          "inter_token_ms": 2.866290901279585,
+          "tokens_per_second": 1381.0406171251373,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00970007386058569,
+          "prefill_ms": 3.0698999762535095,
+          "ttft_ms": 3.1903000781312585,
+          "inter_token_ms": 2.848081809299236,
+          "tokens_per_second": 1390.5304881695583,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006800051778554916,
+          "prefill_ms": 3.802299965173006,
+          "ttft_ms": 4.000600078143179,
+          "inter_token_ms": 2.625118179077452,
+          "tokens_per_second": 1459.991663749547,
+          "live_bytes": 77824,
+          "storage_bytes": 77824,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006800051778554916,
+        "prefill_ms": 2.6560999685898423,
+        "ttft_ms": 2.7747999411076307,
+        "inter_token_ms": 2.5344090853733094,
+        "tokens_per_second": 1574.6636628114395,
+        "live_bytes": 77824,
+        "storage_bytes": 77824,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10174976
+    },
+    {
+      "batch": 4,
+      "prompt": 8,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.031000003218650818,
+          "prefill_ms": 2.8003999032080173,
+          "ttft_ms": 2.933699986897409,
+          "inter_token_ms": 2.326963628134267,
+          "tokens_per_second": 1682.4218523584423,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.026399968191981316,
+          "prefill_ms": 2.444299985654652,
+          "ttft_ms": 2.5797999696806073,
+          "inter_token_ms": 2.456336356276138,
+          "tokens_per_second": 1621.6490204381878,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.034100026823580265,
+          "prefill_ms": 2.2620001109316945,
+          "ttft_ms": 2.380100078880787,
+          "inter_token_ms": 2.419499997896227,
+          "tokens_per_second": 1655.4806725295293,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03490003291517496,
+          "prefill_ms": 3.2128000166267157,
+          "ttft_ms": 3.3509000204503536,
+          "inter_token_ms": 2.441263651813973,
+          "tokens_per_second": 1589.1513831384127,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024999957531690598,
+          "prefill_ms": 2.375599928200245,
+          "ttft_ms": 2.4818999227136374,
+          "inter_token_ms": 2.305463633754037,
+          "tokens_per_second": 1724.0140860114802,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.032400013878941536,
+          "prefill_ms": 2.380400081165135,
+          "ttft_ms": 2.495500026270747,
+          "inter_token_ms": 2.5943181773817,
+          "tokens_per_second": 1546.740567616696,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.030099996365606785,
+          "prefill_ms": 2.7042999863624573,
+          "ttft_ms": 2.8227000730112195,
+          "inter_token_ms": 2.4352090814235536,
+          "tokens_per_second": 1621.0739632147163,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.036800047382712364,
+          "prefill_ms": 3.189500072039664,
+          "ttft_ms": 3.3423000713810325,
+          "inter_token_ms": 2.5878545447168024,
+          "tokens_per_second": 1509.021113862889,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.034499913454055786,
+          "prefill_ms": 2.864499925635755,
+          "ttft_ms": 3.026199876330793,
+          "inter_token_ms": 2.210090899924663,
+          "tokens_per_second": 1755.8491869754212,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.026099965907633305,
+          "prefill_ms": 2.722000004723668,
+          "ttft_ms": 2.863700035959482,
+          "inter_token_ms": 2.195400005968457,
+          "tokens_per_second": 1776.9156379476308,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.025699962861835957,
+          "prefill_ms": 2.755899913609028,
+          "ttft_ms": 2.866199938580394,
+          "inter_token_ms": 2.275254566815089,
+          "tokens_per_second": 1720.8001613738213,
+          "live_bytes": 77824,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.031000003218650818,
+        "prefill_ms": 2.722000004723668,
+        "ttft_ms": 2.863700035959482,
+        "inter_token_ms": 2.419499997896227,
+        "tokens_per_second": 1655.4806725295293,
+        "live_bytes": 77824,
+        "storage_bytes": 262144,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10368000
+    },
+    {
+      "batch": 4,
+      "prompt": 24,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.007999944500625134,
+          "prefill_ms": 2.578300074674189,
+          "ttft_ms": 2.681800047867,
+          "inter_token_ms": 2.8609909138388256,
+          "tokens_per_second": 1405.4525662487158,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005899928510189056,
+          "prefill_ms": 3.1526999082416296,
+          "ttft_ms": 3.2579998951405287,
+          "inter_token_ms": 2.791945452124558,
+          "tokens_per_second": 1413.0364441467682,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.01170008908957243,
+          "prefill_ms": 2.730799955315888,
+          "ttft_ms": 2.826999989338219,
+          "inter_token_ms": 3.0395727371796966,
+          "tokens_per_second": 1323.6887861459888,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.7906999457627535,
+          "ttft_ms": 2.9639998683705926,
+          "inter_token_ms": 2.7021272742951457,
+          "tokens_per_second": 1468.4557403759884,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.1823999704793096,
+          "ttft_ms": 2.959699835628271,
+          "inter_token_ms": 2.8659090907736258,
+          "tokens_per_second": 1391.9216415067172,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00809994526207447,
+          "prefill_ms": 3.1249000458046794,
+          "ttft_ms": 3.4235999919474125,
+          "inter_token_ms": 2.8505818177522584,
+          "tokens_per_second": 1380.1035082701153,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009300070814788342,
+          "prefill_ms": 2.919499995186925,
+          "ttft_ms": 3.0469000339508057,
+          "inter_token_ms": 2.642572719857774,
+          "tokens_per_second": 1494.6193724829466,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0075999414548277855,
+          "prefill_ms": 2.8327000327408314,
+          "ttft_ms": 2.9462999664247036,
+          "inter_token_ms": 2.783654543401843,
+          "tokens_per_second": 1429.9971721895797,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006300047971308231,
+          "prefill_ms": 2.607200061902404,
+          "ttft_ms": 2.706900122575462,
+          "inter_token_ms": 2.7334272692149337,
+          "tokens_per_second": 1464.5487626718914,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.4685999378561974,
+          "ttft_ms": 2.600400010123849,
+          "inter_token_ms": 2.377945453521203,
+          "tokens_per_second": 1669.11238001195,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006199930794537067,
+          "prefill_ms": 2.1240999922156334,
+          "ttft_ms": 2.2112998412922025,
+          "inter_token_ms": 2.474818198772317,
+          "tokens_per_second": 1630.7505174128557,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006300047971308231,
+        "prefill_ms": 2.730799955315888,
+        "ttft_ms": 2.9462999664247036,
+        "inter_token_ms": 2.783654543401843,
+        "tokens_per_second": 1429.9971721895797,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10573824
+    },
+    {
+      "batch": 4,
+      "prompt": 24,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.005599926225841045,
+          "prefill_ms": 2.3577000247314572,
+          "ttft_ms": 2.463199896737933,
+          "inter_token_ms": 2.3019545478746295,
+          "tokens_per_second": 1727.5694944484878,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010400079190731049,
+          "prefill_ms": 2.8458000160753727,
+          "ttft_ms": 2.943200059235096,
+          "inter_token_ms": 2.247190907258879,
+          "tokens_per_second": 1735.2136276514625,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.286100061610341,
+          "ttft_ms": 2.374800038523972,
+          "inter_token_ms": 2.393581830388443,
+          "tokens_per_second": 1672.2291410679998,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006299931555986404,
+          "prefill_ms": 2.6651000371202826,
+          "ttft_ms": 2.767199883237481,
+          "inter_token_ms": 2.1639636463739653,
+          "tokens_per_second": 1806.4943476301503,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010399962775409222,
+          "prefill_ms": 2.3660999722778797,
+          "ttft_ms": 2.4895999813452363,
+          "inter_token_ms": 2.125263637439771,
+          "tokens_per_second": 1855.6103223214543,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00809994526207447,
+          "prefill_ms": 2.6178000262007117,
+          "ttft_ms": 2.7336999773979187,
+          "inter_token_ms": 2.171790915202688,
+          "tokens_per_second": 1802.9252431898246,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006299931555986404,
+          "prefill_ms": 2.360499929636717,
+          "ttft_ms": 2.451599924825132,
+          "inter_token_ms": 2.108390908688307,
+          "tokens_per_second": 1871.7901781320718,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005900044925510883,
+          "prefill_ms": 2.0860000513494015,
+          "ttft_ms": 2.170700114220381,
+          "inter_token_ms": 2.08679999394173,
+          "tokens_per_second": 1910.409739472004,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009500072337687016,
+          "prefill_ms": 2.4558999575674534,
+          "ttft_ms": 2.5758000556379557,
+          "inter_token_ms": 2.080954547802156,
+          "tokens_per_second": 1884.8438857021818,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.333100070245564,
+          "ttft_ms": 2.469400060363114,
+          "inter_token_ms": 2.5139727248725565,
+          "tokens_per_second": 1593.461494530247,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010499963536858559,
+          "prefill_ms": 3.094799933023751,
+          "ttft_ms": 3.221799968741834,
+          "inter_token_ms": 3.306936366822232,
+          "tokens_per_second": 1212.1793721266986,
+          "live_bytes": 143360,
+          "storage_bytes": 143360,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006299931555986404,
+        "prefill_ms": 2.3660999722778797,
+        "ttft_ms": 2.4895999813452363,
+        "inter_token_ms": 2.171790915202688,
+        "tokens_per_second": 1802.9252431898246,
+        "live_bytes": 143360,
+        "storage_bytes": 143360,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10381824
+    },
+    {
+      "batch": 4,
+      "prompt": 24,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.02389994915574789,
+          "prefill_ms": 2.575000049546361,
+          "ttft_ms": 2.7182999765500426,
+          "inter_token_ms": 2.3183545457537877,
+          "tokens_per_second": 1700.9092789663937,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.024700071662664413,
+          "prefill_ms": 2.27870000526309,
+          "ttft_ms": 2.3850001161918044,
+          "inter_token_ms": 2.301199996674603,
+          "tokens_per_second": 1732.9645919963923,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.030800001695752144,
+          "prefill_ms": 2.5168999563902617,
+          "ttft_ms": 2.705099992454052,
+          "inter_token_ms": 2.3457000074400143,
+          "tokens_per_second": 1683.7497062174964,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03190001007169485,
+          "prefill_ms": 3.207299974747002,
+          "ttft_ms": 3.359799971804023,
+          "inter_token_ms": 2.9329818207770586,
+          "tokens_per_second": 1347.459197237881,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03570003900676966,
+          "prefill_ms": 2.6675999397411942,
+          "ttft_ms": 2.819900051690638,
+          "inter_token_ms": 2.6842090830376204,
+          "tokens_per_second": 1483.9455655311313,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02610008232295513,
+          "prefill_ms": 2.321199979633093,
+          "ttft_ms": 2.43010011035949,
+          "inter_token_ms": 2.3554363605481656,
+          "tokens_per_second": 1693.7250967934785,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0377000542357564,
+          "prefill_ms": 3.9492000360041857,
+          "ttft_ms": 4.07600007019937,
+          "inter_token_ms": 2.645636358383027,
+          "tokens_per_second": 1446.7418163253383,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.025300076231360435,
+          "prefill_ms": 2.213599975220859,
+          "ttft_ms": 2.321300096809864,
+          "inter_token_ms": 2.6935636362230237,
+          "tokens_per_second": 1502.3239028147896,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03639992792159319,
+          "prefill_ms": 3.2839999767020345,
+          "ttft_ms": 3.4383998718112707,
+          "inter_token_ms": 2.8728363739157263,
+          "tokens_per_second": 1369.8786521737327,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03430002834647894,
+          "prefill_ms": 3.1787999905645847,
+          "ttft_ms": 3.3235999289900064,
+          "inter_token_ms": 2.6463181817565453,
+          "tokens_per_second": 1479.9695405649184,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02510007470846176,
+          "prefill_ms": 2.351800096221268,
+          "ttft_ms": 2.4924001190811396,
+          "inter_token_ms": 2.418500000864945,
+          "tokens_per_second": 1649.7169631409845,
+          "live_bytes": 143360,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.030800001695752144,
+        "prefill_ms": 2.575000049546361,
+        "ttft_ms": 2.7182999765500426,
+        "inter_token_ms": 2.645636358383027,
+        "tokens_per_second": 1502.3239028147896,
+        "live_bytes": 143360,
+        "storage_bytes": 262144,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10582528
+    },
+    {
+      "batch": 4,
+      "prompt": 48,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.005299923941493034,
+          "prefill_ms": 2.076999982818961,
+          "ttft_ms": 2.1636999445036054,
+          "inter_token_ms": 2.4554363600063054,
+          "tokens_per_second": 1645.3288140610093,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.078199991956353,
+          "ttft_ms": 2.1664000814780593,
+          "inter_token_ms": 2.3745272668417203,
+          "tokens_per_second": 1696.9405565823029,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00800006091594696,
+          "prefill_ms": 2.4228000547736883,
+          "ttft_ms": 2.5270000332966447,
+          "inter_token_ms": 2.3540909063409674,
+          "tokens_per_second": 1688.8325942880037,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.4078000569716096,
+          "ttft_ms": 2.5476000737398863,
+          "inter_token_ms": 3.266827266832644,
+          "tokens_per_second": 1247.3137276984253,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006399932317435741,
+          "prefill_ms": 2.235500025562942,
+          "ttft_ms": 2.3328999523073435,
+          "inter_token_ms": 2.7347545520487158,
+          "tokens_per_second": 1480.7867902469363,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.1097999997437,
+          "ttft_ms": 2.1979998564347625,
+          "inter_token_ms": 2.4052727332508024,
+          "tokens_per_second": 1675.041880594954,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006400048732757568,
+          "prefill_ms": 2.3367999820038676,
+          "ttft_ms": 2.442300086840987,
+          "inter_token_ms": 2.5976454542780463,
+          "tokens_per_second": 1547.5683789917525,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.008399947546422482,
+          "prefill_ms": 3.0288000125437975,
+          "ttft_ms": 3.14659986179322,
+          "inter_token_ms": 2.501818182116205,
+          "tokens_per_second": 1565.2208008449888,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006300047971308231,
+          "prefill_ms": 2.280999906361103,
+          "ttft_ms": 2.371200011111796,
+          "inter_token_ms": 2.6288454590195958,
+          "tokens_per_second": 1534.1099735510238,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.4616000009700656,
+          "ttft_ms": 2.647100016474724,
+          "inter_token_ms": 2.606945451010357,
+          "tokens_per_second": 1532.3958061628825,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.008299946784973145,
+          "prefill_ms": 5.3400000324472785,
+          "ttft_ms": 5.641700001433492,
+          "inter_token_ms": 3.2224818132817745,
+          "tokens_per_second": 1168.1958689988007,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006300047971308231,
+        "prefill_ms": 2.3367999820038676,
+        "ttft_ms": 2.442300086840987,
+        "inter_token_ms": 2.5976454542780463,
+        "tokens_per_second": 1547.5683789917525,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10958848
+    },
+    {
+      "batch": 4,
+      "prompt": 48,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.005300040356814861,
+          "prefill_ms": 2.3236999986693263,
+          "ttft_ms": 2.41199997253716,
+          "inter_token_ms": 2.2881818109784615,
+          "tokens_per_second": 1740.2653972041878,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006399932317435741,
+          "prefill_ms": 2.063599997200072,
+          "ttft_ms": 2.150299958884716,
+          "inter_token_ms": 2.0709908990697428,
+          "tokens_per_second": 1925.2984329430708,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009400071576237679,
+          "prefill_ms": 2.3744000354781747,
+          "ttft_ms": 2.4669001577422023,
+          "inter_token_ms": 2.1765818184410985,
+          "tokens_per_second": 1817.5415368113966,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005700043402612209,
+          "prefill_ms": 2.167799975723028,
+          "ttft_ms": 2.2546000545844436,
+          "inter_token_ms": 2.3561727297915653,
+          "tokens_per_second": 1703.7891511151781,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 2.937600016593933,
+          "ttft_ms": 3.0732000013813376,
+          "inter_token_ms": 2.4977454555813563,
+          "tokens_per_second": 1571.277054769643,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 2.59750010445714,
+          "ttft_ms": 2.688300097361207,
+          "inter_token_ms": 2.137990911829878,
+          "tokens_per_second": 1831.6276211921622,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 2.1924999309703708,
+          "ttft_ms": 2.3018999490886927,
+          "inter_token_ms": 2.533845455301079,
+          "tokens_per_second": 1590.7629719351503,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0078000593930482864,
+          "prefill_ms": 2.5384000036865473,
+          "ttft_ms": 2.629800117574632,
+          "inter_token_ms": 2.419854535467245,
+          "tokens_per_second": 1641.1266330009985,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010100076906383038,
+          "prefill_ms": 3.7278999807313085,
+          "ttft_ms": 3.922400064766407,
+          "inter_token_ms": 2.9998090943660247,
+          "tokens_per_second": 1300.0977745673645,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006100046448409557,
+          "prefill_ms": 2.4305999977514148,
+          "ttft_ms": 2.546000061556697,
+          "inter_token_ms": 2.6315999936989765,
+          "tokens_per_second": 1524.1191864956334,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00609993003308773,
+          "prefill_ms": 2.26540002040565,
+          "ttft_ms": 2.3514999775215983,
+          "inter_token_ms": 2.319809081117538,
+          "tokens_per_second": 1722.3191107171647,
+          "live_bytes": 241664,
+          "storage_bytes": 241664,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006200047209858894,
+        "prefill_ms": 2.3744000354781747,
+        "ttft_ms": 2.4669001577422023,
+        "inter_token_ms": 2.3561727297915653,
+        "tokens_per_second": 1703.7891511151781,
+        "live_bytes": 241664,
+        "storage_bytes": 241664,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10752000
+    },
+    {
+      "batch": 4,
+      "prompt": 48,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.02529995981603861,
+          "prefill_ms": 3.242500009946525,
+          "ttft_ms": 3.5607999889180064,
+          "inter_token_ms": 2.9281454626470804,
+          "tokens_per_second": 1341.8916169593936,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0350000336766243,
+          "prefill_ms": 3.154100035317242,
+          "ttft_ms": 3.2982000848278403,
+          "inter_token_ms": 2.718318179673092,
+          "tokens_per_second": 1445.7961942870334,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.034100026823580265,
+          "prefill_ms": 3.320799907669425,
+          "ttft_ms": 3.4401000011712313,
+          "inter_token_ms": 2.963518173518506,
+          "tokens_per_second": 1331.8978467661955,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.04009995609521866,
+          "prefill_ms": 3.472200012765825,
+          "ttft_ms": 3.626299905590713,
+          "inter_token_ms": 2.8204363664950836,
+          "tokens_per_second": 1385.2374120076768,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02420006785541773,
+          "prefill_ms": 2.3532999912276864,
+          "ttft_ms": 2.4610001128166914,
+          "inter_token_ms": 2.247990902767263,
+          "tokens_per_second": 1765.426329260606,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02829998265951872,
+          "prefill_ms": 3.049700055271387,
+          "ttft_ms": 3.1614999752491713,
+          "inter_token_ms": 2.2085181818428365,
+          "tokens_per_second": 1748.302691031127,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02510007470846176,
+          "prefill_ms": 2.1469000494107604,
+          "ttft_ms": 2.2534001618623734,
+          "inter_token_ms": 2.564627264456993,
+          "tokens_per_second": 1575.614732270421,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.023999949917197227,
+          "prefill_ms": 2.2185000125318766,
+          "ttft_ms": 2.3257998982444406,
+          "inter_token_ms": 2.342090910215947,
+          "tokens_per_second": 1708.8661727357062,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.02510007470846176,
+          "prefill_ms": 2.225800068117678,
+          "ttft_ms": 2.3320000618696213,
+          "inter_token_ms": 2.244509089822796,
+          "tokens_per_second": 1776.3566891421528,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0252000754699111,
+          "prefill_ms": 2.3590000346302986,
+          "ttft_ms": 2.466800040565431,
+          "inter_token_ms": 2.517545468766581,
+          "tokens_per_second": 1591.522479806681,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03709993325173855,
+          "prefill_ms": 3.1937999883666635,
+          "ttft_ms": 3.3439998514950275,
+          "inter_token_ms": 2.3872727231884543,
+          "tokens_per_second": 1621.4025237681087,
+          "live_bytes": 241664,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.02529995981603861,
+        "prefill_ms": 3.049700055271387,
+        "ttft_ms": 3.1614999752491713,
+        "inter_token_ms": 2.517545468766581,
+        "tokens_per_second": 1591.522479806681,
+        "live_bytes": 241664,
+        "storage_bytes": 262144,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 10964992
+    },
+    {
+      "batch": 4,
+      "prompt": 60,
+      "mode": "full",
+      "trials": [
+        {
+          "allocation_ms": 0.008299946784973145,
+          "prefill_ms": 2.9249999206513166,
+          "ttft_ms": 3.0160999158397317,
+          "inter_token_ms": 2.7228545461019333,
+          "tokens_per_second": 1455.9793770278973,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005900044925510883,
+          "prefill_ms": 2.8568999841809273,
+          "ttft_ms": 2.990199951454997,
+          "inter_token_ms": 3.184554548087445,
+          "tokens_per_second": 1262.4834634319916,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009299954399466515,
+          "prefill_ms": 3.1591999577358365,
+          "ttft_ms": 3.287999890744686,
+          "inter_token_ms": 2.905572722242637,
+          "tokens_per_second": 1361.729175448079,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 3.188700065948069,
+          "ttft_ms": 3.2950000604614615,
+          "inter_token_ms": 2.967800003137778,
+          "tokens_per_second": 1335.5295339323382,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 3.215300035662949,
+          "ttft_ms": 3.331499989144504,
+          "inter_token_ms": 3.2423636452718214,
+          "tokens_per_second": 1230.8481285403068,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0100000761449337,
+          "prefill_ms": 3.0993999680504203,
+          "ttft_ms": 3.223000094294548,
+          "inter_token_ms": 3.2058818244629284,
+          "tokens_per_second": 1247.1516821278467,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0097999582067132,
+          "prefill_ms": 3.142199944704771,
+          "ttft_ms": 3.2685999758541584,
+          "inter_token_ms": 2.608209096995944,
+          "tokens_per_second": 1501.9290380990303,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 2.1970000816509128,
+          "ttft_ms": 2.291400101967156,
+          "inter_token_ms": 2.4153727254914967,
+          "tokens_per_second": 1663.1728439562182,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006200047209858894,
+          "prefill_ms": 3.3494000090286136,
+          "ttft_ms": 3.4636000636965036,
+          "inter_token_ms": 2.4207545529035004,
+          "tokens_per_second": 1595.113627510912,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.005799927748739719,
+          "prefill_ms": 2.597499988041818,
+          "ttft_ms": 2.7229998959228396,
+          "inter_token_ms": 3.1303727195005524,
+          "tokens_per_second": 1291.8123385541462,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00970007386058569,
+          "prefill_ms": 3.3322999952360988,
+          "ttft_ms": 3.4502000780776143,
+          "inter_token_ms": 3.1077818288891152,
+          "tokens_per_second": 1275.3814121184218,
+          "live_bytes": 0,
+          "storage_bytes": 0,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.008299946784973145,
+        "prefill_ms": 3.142199944704771,
+        "ttft_ms": 3.2685999758541584,
+        "inter_token_ms": 2.967800003137778,
+        "tokens_per_second": 1335.5295339323382,
+        "live_bytes": 0,
+        "storage_bytes": 0,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 11041280
+    },
+    {
+      "batch": 4,
+      "prompt": 60,
+      "mode": "concat",
+      "trials": [
+        {
+          "allocation_ms": 0.005200039595365524,
+          "prefill_ms": 5.619400064460933,
+          "ttft_ms": 5.795100121758878,
+          "inter_token_ms": 2.6919818165796725,
+          "tokens_per_second": 1355.6679590369997,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006299931555986404,
+          "prefill_ms": 2.318499959073961,
+          "ttft_ms": 2.406399929895997,
+          "inter_token_ms": 3.239590907469392,
+          "tokens_per_second": 1261.7666339210352,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010399962775409222,
+          "prefill_ms": 3.18679993506521,
+          "ttft_ms": 3.414599923416972,
+          "inter_token_ms": 2.874881812286648,
+          "tokens_per_second": 1369.9294827017575,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.01009996049106121,
+          "prefill_ms": 2.4818999227136374,
+          "ttft_ms": 2.574599930085242,
+          "inter_token_ms": 2.4041090986098754,
+          "tokens_per_second": 1654.0431007632822,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.009899958968162537,
+          "prefill_ms": 3.1522000208497047,
+          "ttft_ms": 3.2808000687509775,
+          "inter_token_ms": 2.9365181795914066,
+          "tokens_per_second": 1348.9777261378215,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006299931555986404,
+          "prefill_ms": 2.1359999664127827,
+          "ttft_ms": 2.217099885456264,
+          "inter_token_ms": 2.263690905899487,
+          "tokens_per_second": 1770.061630038264,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.00600004568696022,
+          "prefill_ms": 2.1951000671833754,
+          "ttft_ms": 2.2820000303909183,
+          "inter_token_ms": 2.2236909293992952,
+          "tokens_per_second": 1794.8890363871642,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.008100061677396297,
+          "prefill_ms": 2.2154999896883965,
+          "ttft_ms": 2.304700086824596,
+          "inter_token_ms": 2.6663454588163984,
+          "tokens_per_second": 1517.3307558827732,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.010899966582655907,
+          "prefill_ms": 2.6484999107196927,
+          "ttft_ms": 2.7779999654740095,
+          "inter_token_ms": 2.609263639897108,
+          "tokens_per_second": 1524.78248003898,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006400048732757568,
+          "prefill_ms": 2.5520999915897846,
+          "ttft_ms": 2.6858000783249736,
+          "inter_token_ms": 2.698972725986757,
+          "tokens_per_second": 1482.6483777307653,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.006400048732757568,
+          "prefill_ms": 2.503399970009923,
+          "ttft_ms": 2.5959000922739506,
+          "inter_token_ms": 2.341609088365327,
+          "tokens_per_second": 1692.9067170009703,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.006400048732757568,
+        "prefill_ms": 2.503399970009923,
+        "ttft_ms": 2.5959000922739506,
+        "inter_token_ms": 2.6663454588163984,
+        "tokens_per_second": 1517.3307558827732,
+        "live_bytes": 262144,
+        "storage_bytes": 262144,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 11041280
+    },
+    {
+      "batch": 4,
+      "prompt": 60,
+      "mode": "preallocated",
+      "trials": [
+        {
+          "allocation_ms": 0.026899971999228,
+          "prefill_ms": 3.208500100299716,
+          "ttft_ms": 3.3503000158816576,
+          "inter_token_ms": 2.7490091002122923,
+          "tokens_per_second": 1429.0222460379007,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.025499961338937283,
+          "prefill_ms": 2.4571999674662948,
+          "ttft_ms": 2.566399867646396,
+          "inter_token_ms": 2.792154555208981,
+          "tokens_per_second": 1442.3033595492993,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.038199941627681255,
+          "prefill_ms": 2.8110999846830964,
+          "ttft_ms": 2.934599877335131,
+          "inter_token_ms": 3.2766181763938884,
+          "tokens_per_second": 1231.482865058697,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.0339999096468091,
+          "prefill_ms": 3.4019999438896775,
+          "ttft_ms": 3.5251998342573643,
+          "inter_token_ms": 2.6313636494292454,
+          "tokens_per_second": 1478.2785456373251,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03360002301633358,
+          "prefill_ms": 3.144799964502454,
+          "ttft_ms": 3.2905000261962414,
+          "inter_token_ms": 3.5877636295150626,
+          "tokens_per_second": 1122.6520797168334,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.025099958293139935,
+          "prefill_ms": 2.2788000060245395,
+          "ttft_ms": 2.385899890214205,
+          "inter_token_ms": 3.36011817721142,
+          "tokens_per_second": 1219.908918442654,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.043599982745945454,
+          "prefill_ms": 3.8644999731332064,
+          "ttft_ms": 4.530700040049851,
+          "inter_token_ms": 3.8239454469558867,
+          "tokens_per_second": 1030.1733490881031,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.043599982745945454,
+          "prefill_ms": 3.0403999844565988,
+          "ttft_ms": 3.221199964173138,
+          "inter_token_ms": 3.627927285957743,
+          "tokens_per_second": 1112.9557293546598,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03320001997053623,
+          "prefill_ms": 3.59890004619956,
+          "ttft_ms": 3.785200067795813,
+          "inter_token_ms": 3.402809093875641,
+          "tokens_per_second": 1164.593444868446,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03250001464039087,
+          "prefill_ms": 3.1283999560400844,
+          "ttft_ms": 3.270199988037348,
+          "inter_token_ms": 3.2197000056674536,
+          "tokens_per_second": 1240.7300646340968,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        },
+        {
+          "allocation_ms": 0.03220001235604286,
+          "prefill_ms": 2.92930006980896,
+          "ttft_ms": 3.066200064495206,
+          "inter_token_ms": 3.107163631780581,
+          "tokens_per_second": 1288.7635919412578,
+          "live_bytes": 262144,
+          "storage_bytes": 262144,
+          "process_peak_rss_bytes": 1044733952
+        }
+      ],
+      "median": {
+        "allocation_ms": 0.03320001997053623,
+        "prefill_ms": 3.1283999560400844,
+        "ttft_ms": 3.270199988037348,
+        "inter_token_ms": 3.2766181763938884,
+        "tokens_per_second": 1231.482865058697,
+        "live_bytes": 262144,
+        "storage_bytes": 262144,
+        "process_peak_rss_bytes": 1044733952
+      },
+      "peak_gpu_allocated_bytes": 11303424
+    }
+  ]
+}

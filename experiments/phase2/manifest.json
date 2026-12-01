@@ -1,0 +1,29 @@
+{
+  "figure_directory": "figures",
+  "runs": {
+    "archive": {"result": "results/archive.json", "figures": ["baseline.png"]},
+    "phase1_reproduction": {"result": "results/phase1-reproduction.json", "figures": ["baseline.png"]},
+    "threshold": {"result": "results/generalization.json", "figures": ["generalization.png", "confusion.png", "failure-analysis.png"]},
+    "pythia": {"result": "results/pythia-diagnosis.json", "figures": ["failure-analysis.png"]},
+    "cpu_fp32": {"result": "results/train-cpu-fp32.json", "figures": ["accelerator.png"]},
+    "cuda_fp32": {"result": "results/train-cuda-fp32.json", "figures": ["accelerator.png"]},
+    "cuda_bf16": {"result": "results/train-cuda-bf16.json", "figures": ["accelerator.png"]},
+    "cuda_fp16": {"result": "results/train-cuda-fp16.json", "figures": ["accelerator.png"]},
+    "original_keyword": {"result": "results/instruction-original.json", "figures": []},
+    "instruction_adaptation": {"result": "results/instruction.json", "figures": ["instruction.png"]},
+    "matched_context": {"result": "results/rag.json", "figures": ["retrieval-generation.png"]},
+    "dedicated_embeddings": {"result": "results/dense.json", "figures": ["retrieval-generation.png"]},
+    "cpu_cache": {"result": "results/cache-cpu.json", "figures": ["cache.png"]},
+    "cuda_cache": {"result": "results/cache-cuda.json", "figures": ["cache.png"]}
+  },
+  "captions": {
+    "baseline.png": "Archived rounded character test perplexities and the measured Phase II reproduction.",
+    "generalization.png": "Mean and sample standard deviation across seeds for held-out shift categories, with validation-only adapter screening.",
+    "confusion.png": "Per-class counts averaged over runs in the combined-shift condition.",
+    "failure-analysis.png": "Local seed replay and matched-example Pythia prediction frequencies across original prompt layouts.",
+    "accelerator.png": "Synchronized matched training throughput, loss and measured CUDA peak allocations.",
+    "instruction.png": "Held-out and validation exact match before and after instruction-model adaptation.",
+    "retrieval-generation.png": "Retrieval by query type and matched generator outcomes with failure metrics.",
+    "cache.png": "Synchronized decode latency and measured K/V tensor storage for CPU and CUDA."
+  }
+}
