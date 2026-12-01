@@ -9,9 +9,7 @@ import torch
 
 from trainllm.phase2.common import fingerprint, save
 from trainllm.phase2.instruction import MODEL, REVISION, load
-from trainllm.pretrained import MODEL as PYTHIA, REVISION as PYTHIA_REVISION, load_model
 from trainllm.phase2.common import WORK
-from trainllm.rag import embed
 from trainllm.retrieval import BM25, ranking_metrics, token_f1, tokens
 
 SITES = ("north", "south", "east", "west")
@@ -123,6 +121,9 @@ def generate(question: str, docs: dict, tokenizer, model, chat: bool) -> str:
 
 
 def main() -> None:
+    from trainllm.pretrained import MODEL as PYTHIA, REVISION as PYTHIA_REVISION, load_model
+    from trainllm.rag import embed
+
     torch.set_num_threads(2)
     docs = corpus()
     queries = split_queries()

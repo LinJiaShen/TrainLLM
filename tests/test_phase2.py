@@ -71,3 +71,10 @@ def test_instruction_formatting():
     assert parse('{"alert":"n","x":0}', "json") == ""
     with pytest.raises(ValueError):
         format_prompt(FakeTokenizer(), "x", "unsupported")
+
+def test_lora_scaling_is_explicit():
+    from trainllm.phase2.generalization import Setting, wrap
+    model = Decoder(Config(13, width=16))
+    wrap(model, Setting(rank=4, scale=0.5, target="output"))
+    assert all(block.attention.output.scale == 0.5 for block in model.blocks)
+    assert sum(p.numel() for p in model.parameters() if p.requires_grad) == 2 * 4 * 32
