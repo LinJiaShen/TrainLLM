@@ -1,0 +1,10 @@
+# Limitations and negative results
+
+- The validation and test logs share a synthetic generator and fixed grammar. Character perplexity near 1.3 reflects predictability of this corpus. It says little about general language modeling. One seed, short runs and a common optimizer configuration limit the capacity comparison. The bigram fit is a budget-matched AdamW baseline.
+- The wider decoder marginally improved validation loss and slightly worsened test perplexity. Its measured training throughput was lower.
+- Rank 8 underperformed rank 2 on the local layout-shift test. Pythia improved output validity at both ranks but achieved 50% accuracy, equal to a constant-label predictor on balanced data. The synthetic task measures one-token output validity. It does not measure general structured generation.
+- Eight samples at one prompt quantify observed diversity and timing only. Cache concatenation copies tensors, and absolute position rollover triggers a full prefill. The cache was slower at the shortest tested prompt.
+- The ten-record retrieval set contains distinctive terms that favor BM25. Dense vectors are a frozen language-model representation baseline. Pythia produced no exact answers or correct citations, even with oracle records. No abstentions were observed on the two unanswerable questions in any mode.
+- The security measurements cover fixed serialized outputs at a deterministic validation boundary. They provide evidence about schema and authorization behavior only. Model-level prompt-injection experiments and prompt-mitigation comparisons remain deferred.
+- The CPU path uses FP32. BPE, QLoRA, full fine-tuning, dedicated sentence-embedding models, and GPU timing remain deferred. This is a single-host timing sample. Shared system load and cumulative process-high-water measurements affect timing and memory comparisons.
+- The historical repository carried no source license. Source and synthetic-data redistribution terms require the owner's rights review. Pythia is Apache-2.0, with no model weights in the candidate.

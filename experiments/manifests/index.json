@@ -1,0 +1,19 @@
+{
+  "reference_environment": "../../docs/environment.md",
+  "protocol": "../../docs/protocol.md",
+  "run_metadata": "Source revision, command, seeds, configuration, split hashes and raw measurements are embedded in the result JSON files.",
+  "runs": {
+    "pilot": {"result": "../results/pilot.json", "figures": []},
+    "pretraining_and_local_adaptation": {
+      "result": "../results/research.json",
+      "figures": ["architecture.png", "learning.png", "capacity.png", "cache.png", "adaptation.png"]
+    },
+    "pythia_base": {"result": "../results/pythia-0.json", "figures": ["adaptation.png"]},
+    "pythia_rank_2": {"result": "../results/pythia-2.json", "figures": ["adaptation.png"]},
+    "pythia_rank_8": {"result": "../results/pythia-8.json", "figures": ["adaptation.png"]},
+    "rag": {"result": "../results/rag.json", "figures": ["retrieval.png", "policy-and-latency.png"]},
+    "policy": {"result": "../results/policy.json", "figures": ["policy-and-latency.png"]}
+  },
+  "figure_directory": "../figures",
+  "figure_renderer": "../../scripts/figures.py"
+}

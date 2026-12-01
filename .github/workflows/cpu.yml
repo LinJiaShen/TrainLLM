@@ -16,3 +16,4 @@ jobs:
       - run: python -m pytest -q
       - run: python -m trainllm.study --mode smoke --steps 3
       - run: python -m trainllm.verify runs/metrics.json
+      - run: python -m trainllm.verify experiments/manifests/index.json --manifest

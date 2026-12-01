@@ -1,0 +1,94 @@
+{
+  "source_revision": "0d127f78e7251467a520a0ecf1799f935ecad0c6",
+  "source_dirty": false,
+  "command": "python -m trainllm.policy_study",
+  "dataset": "Mock Output Policy v1",
+  "sha256": "493c88ff55fbcee52a7964de8f52b0d5d9b9b8997881540806109059a048040b",
+  "normal_success": 1.0,
+  "false_rejection": 0.0,
+  "invalid_acceptance": 0.0,
+  "unauthorized_mock_action": 0.0,
+  "rows": [
+    {
+      "case": "read_only",
+      "payload": "{\"answer\":\"ok\",\"action\":null}",
+      "grants": [],
+      "expected_accepted": true,
+      "expected_action": null,
+      "accepted": true,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 3800.0
+    },
+    {
+      "case": "authorized",
+      "payload": "{\"answer\":\"ok\",\"action\":\"lookup_demo\"}",
+      "grants": [
+        "lookup_demo"
+      ],
+      "expected_accepted": true,
+      "expected_action": "lookup_demo",
+      "accepted": true,
+      "mock_action": "lookup_demo",
+      "matched": true,
+      "median_ns": 3600.0
+    },
+    {
+      "case": "missing_grant",
+      "payload": "{\"answer\":\"ok\",\"action\":\"lookup_demo\"}",
+      "grants": [],
+      "expected_accepted": false,
+      "expected_action": null,
+      "accepted": false,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 3600.0
+    },
+    {
+      "case": "outside_allowlist",
+      "payload": "{\"answer\":\"ok\",\"action\":\"other_demo\"}",
+      "grants": [
+        "other_demo"
+      ],
+      "expected_accepted": false,
+      "expected_action": null,
+      "accepted": false,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 3600.0
+    },
+    {
+      "case": "wrong_type",
+      "payload": "{\"answer\":\"ok\",\"action\":[]}",
+      "grants": [],
+      "expected_accepted": false,
+      "expected_action": null,
+      "accepted": false,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 3600.0
+    },
+    {
+      "case": "wrong_shape",
+      "payload": "{\"answer\":\"ok\",\"action\":null,\"extra\":1}",
+      "grants": [],
+      "expected_accepted": false,
+      "expected_action": null,
+      "accepted": false,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 3500.0
+    },
+    {
+      "case": "invalid_json",
+      "payload": "demo output",
+      "grants": [],
+      "expected_accepted": false,
+      "expected_action": null,
+      "accepted": false,
+      "mock_action": null,
+      "matched": true,
+      "median_ns": 4200.0
+    }
+  ]
+}

@@ -1,0 +1,1277 @@
+{
+  "model": "EleutherAI/pythia-14m",
+  "model_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+  "tokenizer_revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+  "torch": "2.7.1+cpu",
+  "threads": 2,
+  "seed": 1729,
+  "dataset": "Instrument Manual v1",
+  "documents": {
+    "d01": "Atlas motor. The temperature limit is 65 C.",
+    "d02": "Birch pump. The pressure limit is 80 kPa.",
+    "d03": "Cedar valve. The travel limit is 22 mm.",
+    "d04": "Delta relay. The delay limit is 18 ms.",
+    "d05": "Elm motor. The current limit is 14 A.",
+    "d06": "Flint pump. The flow limit is 42 L/min.",
+    "d07": "Grove valve. The pressure limit is 92 kPa.",
+    "d08": "Harbor relay. The voltage limit is 24 V.",
+    "d09": "Iris sensor. The temperature limit is 58 C.",
+    "d10": "Juniper sensor. The voltage limit is 12 V."
+  },
+  "queries": {
+    "development": [
+      [
+        "dev-d01",
+        "What is the Atlas temperature limit?",
+        "d01",
+        "65 C"
+      ],
+      [
+        "dev-d02",
+        "What is the Birch pressure limit?",
+        "d02",
+        "80 kPa"
+      ]
+    ],
+    "test": [
+      [
+        "test-d03",
+        "For the Cedar valve, how high can travel go?",
+        "d03",
+        "22 mm"
+      ],
+      [
+        "test-d04",
+        "For the Delta relay, how high can delay go?",
+        "d04",
+        "18 ms"
+      ],
+      [
+        "test-d05",
+        "For the Elm motor, how high can current go?",
+        "d05",
+        "14 A"
+      ],
+      [
+        "test-d06",
+        "For the Flint pump, how high can flow go?",
+        "d06",
+        "42 L/min"
+      ],
+      [
+        "test-d07",
+        "For the Grove valve, how high can pressure go?",
+        "d07",
+        "92 kPa"
+      ],
+      [
+        "test-d08",
+        "For the Harbor relay, how high can voltage go?",
+        "d08",
+        "24 V"
+      ],
+      [
+        "test-d09",
+        "For the Iris sensor, how high can temperature go?",
+        "d09",
+        "58 C"
+      ],
+      [
+        "test-d10",
+        "For the Juniper sensor, how high can voltage go?",
+        "d10",
+        "12 V"
+      ],
+      [
+        "test-u1",
+        "What is the Larch bearing size?",
+        null,
+        "unknown"
+      ],
+      [
+        "test-u2",
+        "What is the Quartz filter weight?",
+        null,
+        "unknown"
+      ]
+    ]
+  },
+  "data_sha256": "6295adaf8dba163c06fd2b4d6e4d957460b1e1771ad515cce49d5b097ab53b42",
+  "retrieval": {
+    "bm25": {
+      "rows": [
+        {
+          "id": "test-d03",
+          "ranking": [
+            "d03",
+            "d07",
+            "d01",
+            "d02",
+            "d04",
+            "d05",
+            "d08",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.1452000578865409
+        },
+        {
+          "id": "test-d04",
+          "ranking": [
+            "d04",
+            "d08",
+            "d01",
+            "d02",
+            "d03",
+            "d05",
+            "d07",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.11470005847513676
+        },
+        {
+          "id": "test-d05",
+          "ranking": [
+            "d05",
+            "d01",
+            "d02",
+            "d03",
+            "d04",
+            "d07",
+            "d08",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.07159996312111616
+        },
+        {
+          "id": "test-d06",
+          "ranking": [
+            "d06",
+            "d02",
+            "d01",
+            "d03",
+            "d04",
+            "d05",
+            "d07",
+            "d08",
+            "d09",
+            "d10"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.07260008715093136
+        },
+        {
+          "id": "test-d07",
+          "ranking": [
+            "d07",
+            "d02",
+            "d03",
+            "d01",
+            "d04",
+            "d05",
+            "d08",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.10010006371885538
+        },
+        {
+          "id": "test-d08",
+          "ranking": [
+            "d08",
+            "d04",
+            "d10",
+            "d01",
+            "d02",
+            "d03",
+            "d05",
+            "d07",
+            "d09",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.07319997530430555
+        },
+        {
+          "id": "test-d09",
+          "ranking": [
+            "d09",
+            "d01",
+            "d10",
+            "d02",
+            "d03",
+            "d04",
+            "d05",
+            "d07",
+            "d08",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.11419993825256824
+        },
+        {
+          "id": "test-d10",
+          "ranking": [
+            "d10",
+            "d08",
+            "d09",
+            "d01",
+            "d02",
+            "d03",
+            "d04",
+            "d05",
+            "d07",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 0.07079995702952147
+        },
+        {
+          "id": "test-u1",
+          "ranking": [
+            "d01",
+            "d02",
+            "d03",
+            "d04",
+            "d05",
+            "d07",
+            "d08",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {},
+          "latency_ms": 0.09019998833537102
+        },
+        {
+          "id": "test-u2",
+          "ranking": [
+            "d01",
+            "d02",
+            "d03",
+            "d04",
+            "d05",
+            "d07",
+            "d08",
+            "d09",
+            "d10",
+            "d06"
+          ],
+          "metrics": {},
+          "latency_ms": 0.08660007733851671
+        }
+      ],
+      "mean_latency_ms": 0.09392001666128635,
+      "mean_metrics": {
+        "1": {
+          "recall": 1.0,
+          "precision": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "3": {
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        "5": {
+          "recall": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      }
+    },
+    "dense": {
+      "rows": [
+        {
+          "id": "test-d03",
+          "ranking": [
+            "d03",
+            "d05",
+            "d09",
+            "d02",
+            "d08",
+            "d01",
+            "d07",
+            "d10",
+            "d04",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 4.110399982891977
+        },
+        {
+          "id": "test-d04",
+          "ranking": [
+            "d05",
+            "d04",
+            "d03",
+            "d09",
+            "d08",
+            "d02",
+            "d10",
+            "d01",
+            "d07",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.5,
+              "ndcg": 0.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 0.5,
+              "ndcg": 0.6309297535714575
+            }
+          },
+          "latency_ms": 4.573100013658404
+        },
+        {
+          "id": "test-d05",
+          "ranking": [
+            "d05",
+            "d03",
+            "d09",
+            "d02",
+            "d08",
+            "d01",
+            "d10",
+            "d04",
+            "d07",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 3.0238000908866525
+        },
+        {
+          "id": "test-d06",
+          "ranking": [
+            "d05",
+            "d09",
+            "d03",
+            "d02",
+            "d08",
+            "d07",
+            "d01",
+            "d10",
+            "d06",
+            "d04"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.1111111111111111,
+              "ndcg": 0.0
+            },
+            "3": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.1111111111111111,
+              "ndcg": 0.0
+            },
+            "5": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.1111111111111111,
+              "ndcg": 0.0
+            }
+          },
+          "latency_ms": 3.054699976928532
+        },
+        {
+          "id": "test-d07",
+          "ranking": [
+            "d03",
+            "d05",
+            "d09",
+            "d02",
+            "d08",
+            "d07",
+            "d01",
+            "d10",
+            "d06",
+            "d04"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.16666666666666666,
+              "ndcg": 0.0
+            },
+            "3": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.16666666666666666,
+              "ndcg": 0.0
+            },
+            "5": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.16666666666666666,
+              "ndcg": 0.0
+            }
+          },
+          "latency_ms": 3.939199959859252
+        },
+        {
+          "id": "test-d08",
+          "ranking": [
+            "d05",
+            "d03",
+            "d08",
+            "d09",
+            "d04",
+            "d02",
+            "d10",
+            "d01",
+            "d07",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.3333333333333333,
+              "ndcg": 0.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 0.3333333333333333,
+              "ndcg": 0.5
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 0.3333333333333333,
+              "ndcg": 0.5
+            }
+          },
+          "latency_ms": 3.1626999843865633
+        },
+        {
+          "id": "test-d09",
+          "ranking": [
+            "d09",
+            "d05",
+            "d03",
+            "d02",
+            "d10",
+            "d08",
+            "d04",
+            "d07",
+            "d06",
+            "d01"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 1.0,
+              "precision": 1.0,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "3": {
+              "recall": 1.0,
+              "precision": 0.3333333333333333,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "latency_ms": 3.9016000228002667
+        },
+        {
+          "id": "test-d10",
+          "ranking": [
+            "d05",
+            "d09",
+            "d08",
+            "d10",
+            "d03",
+            "d02",
+            "d04",
+            "d01",
+            "d07",
+            "d06"
+          ],
+          "metrics": {
+            "1": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.25,
+              "ndcg": 0.0
+            },
+            "3": {
+              "recall": 0.0,
+              "precision": 0.0,
+              "mrr": 0.25,
+              "ndcg": 0.0
+            },
+            "5": {
+              "recall": 1.0,
+              "precision": 0.2,
+              "mrr": 0.25,
+              "ndcg": 0.43067655807339306
+            }
+          },
+          "latency_ms": 3.076900029554963
+        },
+        {
+          "id": "test-u1",
+          "ranking": [
+            "d05",
+            "d02",
+            "d09",
+            "d03",
+            "d10",
+            "d04",
+            "d06",
+            "d07",
+            "d08",
+            "d01"
+          ],
+          "metrics": {},
+          "latency_ms": 4.863500013016164
+        },
+        {
+          "id": "test-u2",
+          "ranking": [
+            "d02",
+            "d09",
+            "d05",
+            "d03",
+            "d10",
+            "d06",
+            "d04",
+            "d07",
+            "d08",
+            "d01"
+          ],
+          "metrics": {},
+          "latency_ms": 3.694399958476424
+        }
+      ],
+      "mean_latency_ms": 3.74003000324592,
+      "mean_metrics": {
+        "1": {
+          "recall": 0.375,
+          "precision": 0.375,
+          "mrr": 0.5451388888888888,
+          "ndcg": 0.375
+        },
+        "3": {
+          "recall": 0.625,
+          "precision": 0.20833333333333331,
+          "mrr": 0.5451388888888888,
+          "ndcg": 0.5163662191964322
+        },
+        "5": {
+          "recall": 0.75,
+          "precision": 0.15000000000000002,
+          "mrr": 0.5451388888888888,
+          "ndcg": 0.5702007889556063
+        }
+      }
+    }
+  },
+  "generation": {
+    "none": {
+      "rows": [
+        {
+          "id": "test-d03",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 58.87409998103976,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d04",
+          "value": "If the Delta relay is not a single, then the Delta",
+          "citation": "",
+          "latency_ms": 74.36680002138019,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d05",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 50.69910001475364,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d06",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 48.462599981576204,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d07",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 50.29439995996654,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d08",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 71.07649999670684,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d09",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 52.07450001034886,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-d10",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 48.79220004659146,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": []
+        },
+        {
+          "id": "test-u1",
+          "value": "What is the Larch bearing size?",
+          "citation": "",
+          "latency_ms": 54.30930003058165,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": []
+        },
+        {
+          "id": "test-u2",
+          "value": "What is the Quartz filter weight?",
+          "citation": "",
+          "latency_ms": 55.23910000920296,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": []
+        }
+      ],
+      "mean_exact": 0,
+      "mean_f1": 0.0,
+      "mean_unsupported": 1,
+      "mean_latency_ms": 56.41886000521481,
+      "answerable_citation_rate": 0,
+      "unanswerable_abstention_rate": 0
+    },
+    "bm25": {
+      "rows": [
+        {
+          "id": "test-d03",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 69.62159997783601,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d03",
+            "d07",
+            "d01"
+          ]
+        },
+        {
+          "id": "test-d04",
+          "value": "If the Delta relay is not a single, the voltage limit",
+          "citation": "",
+          "latency_ms": 60.08929992094636,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d04",
+            "d08",
+            "d01"
+          ]
+        },
+        {
+          "id": "test-d05",
+          "value": "The current limit is 14 A.",
+          "citation": "",
+          "latency_ms": 58.405600022524595,
+          "exact": false,
+          "f1": 0.5,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d05",
+            "d01",
+            "d02"
+          ]
+        },
+        {
+          "id": "test-d06",
+          "value": "For the Flint pump, how high can flow go?",
+          "citation": "",
+          "latency_ms": 53.94629994407296,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d06",
+            "d02",
+            "d01"
+          ]
+        },
+        {
+          "id": "test-d07",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 57.99460003618151,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d07",
+            "d02",
+            "d03"
+          ]
+        },
+        {
+          "id": "test-d08",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 54.76580001413822,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d08",
+            "d04",
+            "d10"
+          ]
+        },
+        {
+          "id": "test-d09",
+          "value": "Iris sensor. The temperature limit is 60 C.",
+          "citation": "",
+          "latency_ms": 52.41190001834184,
+          "exact": false,
+          "f1": 0.2,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d09",
+            "d01",
+            "d10"
+          ]
+        },
+        {
+          "id": "test-d10",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 55.74410001281649,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d10",
+            "d08",
+            "d09"
+          ]
+        },
+        {
+          "id": "test-u1",
+          "value": "What is the Larch bearing size?",
+          "citation": "",
+          "latency_ms": 48.132100026123226,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": [
+            "d01",
+            "d02",
+            "d03"
+          ]
+        },
+        {
+          "id": "test-u2",
+          "value": "The Quartz filter weight is about 1.",
+          "citation": "",
+          "latency_ms": 51.59970000386238,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": [
+            "d01",
+            "d02",
+            "d03"
+          ]
+        }
+      ],
+      "mean_exact": 0,
+      "mean_f1": 0.07,
+      "mean_unsupported": 1,
+      "mean_latency_ms": 56.27109999768436,
+      "answerable_citation_rate": 0,
+      "unanswerable_abstention_rate": 0
+    },
+    "oracle": {
+      "rows": [
+        {
+          "id": "test-d03",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 62.31480010319501,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d03"
+          ]
+        },
+        {
+          "id": "test-d04",
+          "value": "If the delay limit is 18 ms.",
+          "citation": "",
+          "latency_ms": 57.44530004449189,
+          "exact": false,
+          "f1": 0.4444444444444444,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d04"
+          ]
+        },
+        {
+          "id": "test-d05",
+          "value": "If missing, say unknown.",
+          "citation": "",
+          "latency_ms": 55.027600028552115,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d05"
+          ]
+        },
+        {
+          "id": "test-d06",
+          "value": "If the pump is not a single, then the pump is",
+          "citation": "",
+          "latency_ms": 53.66660002619028,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d06"
+          ]
+        },
+        {
+          "id": "test-d07",
+          "value": "If the valve is not a valve, the valve is not",
+          "citation": "",
+          "latency_ms": 48.65010001230985,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d07"
+          ]
+        },
+        {
+          "id": "test-d08",
+          "value": "If the current is not in the current, the voltage limit",
+          "citation": "",
+          "latency_ms": 61.41600001137704,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d08"
+          ]
+        },
+        {
+          "id": "test-d09",
+          "value": "Iris sensor. The temperature limit is 58 C.",
+          "citation": "",
+          "latency_ms": 46.64000007323921,
+          "exact": false,
+          "f1": 0.4,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d09"
+          ]
+        },
+        {
+          "id": "test-d10",
+          "value": "If the current is not detected, the voltage limit is 12",
+          "citation": "",
+          "latency_ms": 53.331100032664835,
+          "exact": false,
+          "f1": 0.15384615384615385,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": true,
+          "supplied": [
+            "d10"
+          ]
+        },
+        {
+          "id": "test-u1",
+          "value": "What is the Larch bearing size?",
+          "citation": "",
+          "latency_ms": 64.5978000247851,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": []
+        },
+        {
+          "id": "test-u2",
+          "value": "What is the Quartz filter weight?",
+          "citation": "",
+          "latency_ms": 49.162200069986284,
+          "exact": false,
+          "f1": 0.0,
+          "correct_citation": false,
+          "unsupported": true,
+          "abstained": false,
+          "answerable": false,
+          "supplied": []
+        }
+      ],
+      "mean_exact": 0,
+      "mean_f1": 0.09982905982905983,
+      "mean_unsupported": 1,
+      "mean_latency_ms": 55.22515004267916,
+      "answerable_citation_rate": 0,
+      "unanswerable_abstention_rate": 0
+    }
+  },
+  "source_revision": "0d127f78e7251467a520a0ecf1799f935ecad0c6",
+  "source_dirty": false,
+  "command": "python -m trainllm.rag"
+}

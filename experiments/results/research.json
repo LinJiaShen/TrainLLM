@@ -1,0 +1,3479 @@
+{
+  "source_revision": "0c63431c5a59607eaab97b8494fd9b570ceeaa57",
+  "source_dirty": false,
+  "command": "python -m trainllm.study --mode research --steps 240 --work runs/research --output runs/research.json",
+  "python": "3.12.4",
+  "torch": "2.7.1+cpu",
+  "hardware": {
+    "os": "Windows",
+    "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+    "threads": 2,
+    "cuda_available": false,
+    "precision": "float32"
+  },
+  "seed": 1729,
+  "batch_size": 16,
+  "learning_rate": 0.002,
+  "steps": 240,
+  "dataset": "Instrument Log v1",
+  "alphabet": "\n ,.0123456789:;=acdegilmnoprstuvy",
+  "splits": {
+    "train": {
+      "documents": 480,
+      "sha256": "8acd5460a544a9126823dff08950690206517bb299d864a9d037ad32f1bf8960",
+      "windows": 960,
+      "targets": 45826
+    },
+    "validation": {
+      "documents": 60,
+      "sha256": "2a9c19c38b096fa22ec563819d260d567265c54952cd4131c9593ac66157a9dd",
+      "windows": 120,
+      "targets": 5738
+    },
+    "test": {
+      "documents": 60,
+      "sha256": "6db627820979f6f063251005a7305e8f321387d69791f57505861a29568baf88",
+      "windows": 120,
+      "targets": 5728
+    }
+  },
+  "models": {
+    "bigram": {
+      "config": {
+        "vocab": 38
+      },
+      "parameters": 1444,
+      "history": [
+        {
+          "step": 20,
+          "train_loss": 3.606485658728996,
+          "training_loss_sum": 54623.831787109375,
+          "interval_tokens": 15146,
+          "gradient_norm": 0.11845377832651138,
+          "tokens": 15146,
+          "validation": {
+            "loss": 3.573297031917153,
+            "perplexity": 35.6338857452988,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 40,
+          "train_loss": 3.5433476524377845,
+          "training_loss_sum": 54461.25341796875,
+          "interval_tokens": 15370,
+          "gradient_norm": 0.11836138367652893,
+          "tokens": 30516,
+          "validation": {
+            "loss": 3.5097207368230436,
+            "perplexity": 33.43892821857892,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 60,
+          "train_loss": 3.4798078346103702,
+          "training_loss_sum": 53547.282958984375,
+          "interval_tokens": 15388,
+          "gradient_norm": 0.12075790017843246,
+          "tokens": 45904,
+          "validation": {
+            "loss": 3.447194697425606,
+            "perplexity": 31.41214801095916,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 80,
+          "train_loss": 3.4175982293742178,
+          "training_loss_sum": 51885.976318359375,
+          "interval_tokens": 15182,
+          "gradient_norm": 0.11823009699583054,
+          "tokens": 61086,
+          "validation": {
+            "loss": 3.385765205986951,
+            "perplexity": 29.54058870509111,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 100,
+          "train_loss": 3.356186941218249,
+          "training_loss_sum": 50208.556640625,
+          "interval_tokens": 14960,
+          "gradient_norm": 0.11289359629154205,
+          "tokens": 76046,
+          "validation": {
+            "loss": 3.325299938118138,
+            "perplexity": 27.80733787257261,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 120,
+          "train_loss": 3.296820820095457,
+          "training_loss_sum": 49841.337158203125,
+          "interval_tokens": 15118,
+          "gradient_norm": 0.11821994930505753,
+          "tokens": 91164,
+          "validation": {
+            "loss": 3.2656962679586745,
+            "perplexity": 26.19834571064932,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 140,
+          "train_loss": 3.236762485427827,
+          "training_loss_sum": 50150.39794921875,
+          "interval_tokens": 15494,
+          "gradient_norm": 0.1108083575963974,
+          "tokens": 106658,
+          "validation": {
+            "loss": 3.2071121763626262,
+            "perplexity": 24.707631817197118,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 160,
+          "train_loss": 3.1795467611584187,
+          "training_loss_sum": 47922.12878417969,
+          "interval_tokens": 15072,
+          "gradient_norm": 0.11184573918581009,
+          "tokens": 121730,
+          "validation": {
+            "loss": 3.1496009334698503,
+            "perplexity": 23.32675379655782,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 180,
+          "train_loss": 3.12290664230741,
+          "training_loss_sum": 47855.42138671875,
+          "interval_tokens": 15324,
+          "gradient_norm": 0.12053023278713226,
+          "tokens": 137054,
+          "validation": {
+            "loss": 3.093237040889683,
+            "perplexity": 22.048333942825327,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 200,
+          "train_loss": 3.0661960663366044,
+          "training_loss_sum": 47121.30114746094,
+          "interval_tokens": 15368,
+          "gradient_norm": 0.11564912647008896,
+          "tokens": 152422,
+          "validation": {
+            "loss": 3.0378883018772873,
+            "perplexity": 20.86114425045733,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 220,
+          "train_loss": 3.010259841689566,
+          "training_loss_sum": 45256.24645996094,
+          "interval_tokens": 15034,
+          "gradient_norm": 0.10944100469350815,
+          "tokens": 167456,
+          "validation": {
+            "loss": 2.983584840441465,
+            "perplexity": 19.758520982239965,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 240,
+          "train_loss": 2.956682297491258,
+          "training_loss_sum": 46928.46142578125,
+          "interval_tokens": 15872,
+          "gradient_norm": 0.10302428901195526,
+          "tokens": 183328,
+          "validation": {
+            "loss": 2.9303643966892863,
+            "perplexity": 18.734456026748834,
+            "tokens": 5738
+          }
+        }
+      ],
+      "train_step_seconds": 0.27006749890279025,
+      "tokens_per_second": 678822.889628745,
+      "checkpoint_bytes": 31881,
+      "process_peak_rss_bytes": 274214912,
+      "wall_seconds": 1.4677292000269517,
+      "test": {
+        "loss": 2.931365284839822,
+        "perplexity": 18.753216508798676,
+        "tokens": 5728
+      }
+    },
+    "decoder": {
+      "config": {
+        "vocab": 38,
+        "context": 64,
+        "width": 64,
+        "heads": 4,
+        "depth": 2
+      },
+      "parameters": 109056,
+      "history": [
+        {
+          "step": 20,
+          "train_loss": 2.3244538316634755,
+          "training_loss_sum": 35206.177734375,
+          "interval_tokens": 15146,
+          "gradient_norm": 0.5215352773666382,
+          "tokens": 15146,
+          "validation": {
+            "loss": 1.2645623415511176,
+            "perplexity": 3.541542410919055,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 40,
+          "train_loss": 0.858170534529776,
+          "training_loss_sum": 13190.081115722656,
+          "interval_tokens": 15370,
+          "gradient_norm": 0.26745671033859253,
+          "tokens": 30516,
+          "validation": {
+            "loss": 0.5001786379250719,
+            "perplexity": 1.6490158211551056,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 60,
+          "train_loss": 0.4125551551479719,
+          "training_loss_sum": 6348.398727416992,
+          "interval_tokens": 15388,
+          "gradient_norm": 0.14078864455223083,
+          "tokens": 45904,
+          "validation": {
+            "loss": 0.34157574222494225,
+            "perplexity": 1.4071631709392172,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 80,
+          "train_loss": 0.31645151077248396,
+          "training_loss_sum": 4804.366836547852,
+          "interval_tokens": 15182,
+          "gradient_norm": 0.13568013906478882,
+          "tokens": 61086,
+          "validation": {
+            "loss": 0.3038433203924903,
+            "perplexity": 1.3550567296999356,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 100,
+          "train_loss": 0.30075656156488917,
+          "training_loss_sum": 4499.318161010742,
+          "interval_tokens": 14960,
+          "gradient_norm": 0.1790463626384735,
+          "tokens": 76046,
+          "validation": {
+            "loss": 0.2955442304268827,
+            "perplexity": 1.3438575278620315,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 120,
+          "train_loss": 0.2927669036134492,
+          "training_loss_sum": 4426.050048828125,
+          "interval_tokens": 15118,
+          "gradient_norm": 0.11060887575149536,
+          "tokens": 91164,
+          "validation": {
+            "loss": 0.2907657457087754,
+            "perplexity": 1.3374512435576953,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 140,
+          "train_loss": 0.2873782956463238,
+          "training_loss_sum": 4452.639312744141,
+          "interval_tokens": 15494,
+          "gradient_norm": 0.14514291286468506,
+          "tokens": 106658,
+          "validation": {
+            "loss": 0.28727553571379943,
+            "perplexity": 1.3327913945158414,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 160,
+          "train_loss": 0.28413215564314726,
+          "training_loss_sum": 4282.439849853516,
+          "interval_tokens": 15072,
+          "gradient_norm": 0.14688542485237122,
+          "tokens": 121730,
+          "validation": {
+            "loss": 0.2866404531059385,
+            "perplexity": 1.3319452306017106,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 180,
+          "train_loss": 0.281283906096735,
+          "training_loss_sum": 4310.394577026367,
+          "interval_tokens": 15324,
+          "gradient_norm": 0.12815074622631073,
+          "tokens": 137054,
+          "validation": {
+            "loss": 0.2854754400402879,
+            "perplexity": 1.3303944005493715,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 200,
+          "train_loss": 0.2822565488800414,
+          "training_loss_sum": 4337.718643188477,
+          "interval_tokens": 15368,
+          "gradient_norm": 0.179839625954628,
+          "tokens": 152422,
+          "validation": {
+            "loss": 0.285483306108264,
+            "perplexity": 1.3304048655633205,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 220,
+          "train_loss": 0.27991949124302623,
+          "training_loss_sum": 4208.309631347656,
+          "interval_tokens": 15034,
+          "gradient_norm": 0.10428678244352341,
+          "tokens": 167456,
+          "validation": {
+            "loss": 0.2839170118872402,
+            "perplexity": 1.3283226911852937,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 240,
+          "train_loss": 0.2747817039489746,
+          "training_loss_sum": 4361.335205078125,
+          "interval_tokens": 15872,
+          "gradient_norm": 0.11110051721334457,
+          "tokens": 183328,
+          "validation": {
+            "loss": 0.2813421484068654,
+            "perplexity": 1.3249068411585863,
+            "tokens": 5738
+          }
+        }
+      ],
+      "train_step_seconds": 3.6105333007872105,
+      "tokens_per_second": 50775.878444336384,
+      "checkpoint_bytes": 1354195,
+      "process_peak_rss_bytes": 303448064,
+      "wall_seconds": 4.113276099902578,
+      "test": {
+        "loss": 0.283012805704298,
+        "perplexity": 1.3271221564422455,
+        "tokens": 5728
+      }
+    },
+    "wider": {
+      "config": {
+        "vocab": 38,
+        "context": 64,
+        "width": 96,
+        "heads": 4,
+        "depth": 3
+      },
+      "parameters": 349152,
+      "history": [
+        {
+          "step": 20,
+          "train_loss": 1.6377967341831177,
+          "training_loss_sum": 24806.0693359375,
+          "interval_tokens": 15146,
+          "gradient_norm": 0.3799932897090912,
+          "tokens": 15146,
+          "validation": {
+            "loss": 0.5962346988756426,
+            "perplexity": 1.8152708747642485,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 40,
+          "train_loss": 0.4261755005756445,
+          "training_loss_sum": 6550.317443847656,
+          "interval_tokens": 15370,
+          "gradient_norm": 0.2357763797044754,
+          "tokens": 30516,
+          "validation": {
+            "loss": 0.32973647491572083,
+            "perplexity": 1.3906016217644726,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 60,
+          "train_loss": 0.30590958740297836,
+          "training_loss_sum": 4707.336730957031,
+          "interval_tokens": 15388,
+          "gradient_norm": 0.13924172520637512,
+          "tokens": 45904,
+          "validation": {
+            "loss": 0.29669011283228314,
+            "perplexity": 1.345398313169367,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 80,
+          "train_loss": 0.28809364930927917,
+          "training_loss_sum": 4373.837783813477,
+          "interval_tokens": 15182,
+          "gradient_norm": 0.13898374140262604,
+          "tokens": 61086,
+          "validation": {
+            "loss": 0.2868090922427784,
+            "perplexity": 1.3321698676364828,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 100,
+          "train_loss": 0.28905332942697454,
+          "training_loss_sum": 4324.237808227539,
+          "interval_tokens": 14960,
+          "gradient_norm": 0.17234215140342712,
+          "tokens": 76046,
+          "validation": {
+            "loss": 0.28416916217983457,
+            "perplexity": 1.3286576703713109,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 120,
+          "train_loss": 0.28612671927936434,
+          "training_loss_sum": 4325.66374206543,
+          "interval_tokens": 15118,
+          "gradient_norm": 0.13600002229213715,
+          "tokens": 91164,
+          "validation": {
+            "loss": 0.28315635939099804,
+            "perplexity": 1.3273126833956002,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 140,
+          "train_loss": 0.2813076700289603,
+          "training_loss_sum": 4358.581039428711,
+          "interval_tokens": 15494,
+          "gradient_norm": 0.16447068750858307,
+          "tokens": 106658,
+          "validation": {
+            "loss": 0.28002838209224684,
+            "perplexity": 1.3231673660627494,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 160,
+          "train_loss": 0.28051475658538233,
+          "training_loss_sum": 4227.918411254883,
+          "interval_tokens": 15072,
+          "gradient_norm": 0.16901178658008575,
+          "tokens": 121730,
+          "validation": {
+            "loss": 0.28211780972246425,
+            "perplexity": 1.325934918810532,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 180,
+          "train_loss": 0.27896929894997224,
+          "training_loss_sum": 4274.925537109375,
+          "interval_tokens": 15324,
+          "gradient_norm": 0.13747572898864746,
+          "tokens": 137054,
+          "validation": {
+            "loss": 0.2810745106295203,
+            "perplexity": 1.3245522934837215,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 200,
+          "train_loss": 0.2795682854481131,
+          "training_loss_sum": 4296.405410766602,
+          "interval_tokens": 15368,
+          "gradient_norm": 0.21343301236629486,
+          "tokens": 152422,
+          "validation": {
+            "loss": 0.2829810561681716,
+            "perplexity": 1.3270800215982799,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 220,
+          "train_loss": 0.2778981097029675,
+          "training_loss_sum": 4177.920181274414,
+          "interval_tokens": 15034,
+          "gradient_norm": 0.11675858497619629,
+          "tokens": 167456,
+          "validation": {
+            "loss": 0.2814786478217448,
+            "perplexity": 1.3250877025106278,
+            "tokens": 5738
+          }
+        },
+        {
+          "step": 240,
+          "train_loss": 0.27518060515003817,
+          "training_loss_sum": 4367.666564941406,
+          "interval_tokens": 15872,
+          "gradient_norm": 0.11356497555971146,
+          "tokens": 183328,
+          "validation": {
+            "loss": 0.2803467690383736,
+            "perplexity": 1.3235887123516643,
+            "tokens": 5738
+          }
+        }
+      ],
+      "train_step_seconds": 7.955021200119518,
+      "tokens_per_second": 23045.570261616103,
+      "checkpoint_bytes": 4241243,
+      "process_peak_rss_bytes": 324505600,
+      "wall_seconds": 8.998752500046976,
+      "test": {
+        "loss": 0.2838529394991571,
+        "perplexity": 1.3282375851048285,
+        "tokens": 5728
+      }
+    }
+  },
+  "inference": {
+    "8": {
+      "uncached": {
+        "median": {
+          "prefill_ms": 0.87420002091676,
+          "ttft_ms": 0.9061000309884548,
+          "decode_ms": 9.872199967503548,
+          "inter_token_ms": 0.8974727243185043,
+          "tokens_per_second": 1114.9307815458212,
+          "cache_bytes": 0
+        },
+        "trials": [
+          {
+            "prefill_ms": 0.8952000644057989,
+            "ttft_ms": 0.929799978621304,
+            "decode_ms": 10.216700029559433,
+            "inter_token_ms": 0.9287909117781303,
+            "tokens_per_second": 1076.571120189553,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.86240004748106,
+            "ttft_ms": 0.8908000309020281,
+            "decode_ms": 9.872199967503548,
+            "inter_token_ms": 0.8974727243185043,
+            "tokens_per_second": 1114.9307815458212,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.87420002091676,
+            "ttft_ms": 0.9061000309884548,
+            "decode_ms": 10.238799965009093,
+            "inter_token_ms": 0.9307999968190085,
+            "tokens_per_second": 1076.7256776022703,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.9214000310748816,
+            "ttft_ms": 0.9542000479996204,
+            "decode_ms": 10.724599938839674,
+            "inter_token_ms": 0.9749636308036067,
+            "tokens_per_second": 1027.5028267906516,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.1299001052975655,
+            "ttft_ms": 1.202800078317523,
+            "decode_ms": 8.178799878805876,
+            "inter_token_ms": 0.743527261709625,
+            "tokens_per_second": 1279.099519788036,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.6967999506741762,
+            "ttft_ms": 0.7229999173432589,
+            "decode_ms": 8.737599942833185,
+            "inter_token_ms": 0.7943272675302896,
+            "tokens_per_second": 1268.4185122883102,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.6877999985590577,
+            "ttft_ms": 0.7146000862121582,
+            "decode_ms": 8.379200007766485,
+            "inter_token_ms": 0.7617454552514986,
+            "tokens_per_second": 1319.5803598042214,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.6766000296920538,
+            "ttft_ms": 0.7028999971225858,
+            "decode_ms": 8.82930017542094,
+            "inter_token_ms": 0.8026636523109946,
+            "tokens_per_second": 1258.8908943146942,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.678699929267168,
+            "ttft_ms": 0.7051000138744712,
+            "decode_ms": 8.410600014030933,
+            "inter_token_ms": 0.7646000012755394,
+            "tokens_per_second": 1316.4101454923969,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.92739996034652,
+            "ttft_ms": 0.95549994148314,
+            "decode_ms": 10.515899979509413,
+            "inter_token_ms": 0.9559909072281285,
+            "tokens_per_second": 1046.0798230946612,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.286099897697568,
+            "ttft_ms": 1.3214999344199896,
+            "decode_ms": 13.577000121586025,
+            "inter_token_ms": 1.2342727383260022,
+            "tokens_per_second": 805.4502100808769,
+            "cache_bytes": 0
+          }
+        ]
+      },
+      "cached": {
+        "median": {
+          "prefill_ms": 1.1696000583469868,
+          "ttft_ms": 1.2095000129193068,
+          "decode_ms": 11.647599982097745,
+          "inter_token_ms": 1.0588727256452495,
+          "tokens_per_second": 930.052324449257,
+          "cache_bytes": 19456
+        },
+        "trials": [
+          {
+            "prefill_ms": 0.9812999051064253,
+            "ttft_ms": 1.0152999311685562,
+            "decode_ms": 11.579500045627356,
+            "inter_token_ms": 1.0526818223297596,
+            "tokens_per_second": 952.774162520108,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.1696000583469868,
+            "ttft_ms": 1.2095000129193068,
+            "decode_ms": 11.377700022421777,
+            "inter_token_ms": 1.034336365674707,
+            "tokens_per_second": 953.3494316692829,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.281099976040423,
+            "ttft_ms": 1.3256999664008617,
+            "decode_ms": 11.576799908652902,
+            "inter_token_ms": 1.052436355332082,
+            "tokens_per_second": 930.052324449257,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.2125000357627869,
+            "ttft_ms": 1.2509000953286886,
+            "decode_ms": 12.07039994187653,
+            "inter_token_ms": 1.097309085625139,
+            "tokens_per_second": 900.8129812019139,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.1975999223068357,
+            "ttft_ms": 1.2317999498918653,
+            "decode_ms": 11.647599982097745,
+            "inter_token_ms": 1.0588727256452495,
+            "tokens_per_second": 931.7204266787793,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.1559000704437494,
+            "ttft_ms": 1.1900999816134572,
+            "decode_ms": 11.992199928499758,
+            "inter_token_ms": 1.090199993499978,
+            "tokens_per_second": 910.3115603365861,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 0.9939000010490417,
+            "ttft_ms": 1.0330999502912164,
+            "decode_ms": 11.974200024269521,
+            "inter_token_ms": 1.0885636385699564,
+            "tokens_per_second": 922.5588725922534,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.2640999630093575,
+            "ttft_ms": 1.3069999404251575,
+            "decode_ms": 11.686700046993792,
+            "inter_token_ms": 1.0624272769994356,
+            "tokens_per_second": 923.5244781408612,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.141499960795045,
+            "ttft_ms": 1.1835999321192503,
+            "decode_ms": 11.958400020375848,
+            "inter_token_ms": 1.0871272745796225,
+            "tokens_per_second": 913.103031759007,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 1.2174999574199319,
+            "ttft_ms": 1.2620000634342432,
+            "decode_ms": 7.318499963730574,
+            "inter_token_ms": 0.6653181785209612,
+            "tokens_per_second": 1398.519895345197,
+            "cache_bytes": 19456
+          },
+          {
+            "prefill_ms": 0.681100063957274,
+            "ttft_ms": 0.7073000306263566,
+            "decode_ms": 6.531899911351502,
+            "inter_token_ms": 0.5938090828501366,
+            "tokens_per_second": 1657.6417416537633,
+            "cache_bytes": 19456
+          }
+        ]
+      }
+    },
+    "24": {
+      "uncached": {
+        "median": {
+          "prefill_ms": 0.8184999460354447,
+          "ttft_ms": 0.8455999195575714,
+          "decode_ms": 10.242499993182719,
+          "inter_token_ms": 0.9311363630166108,
+          "tokens_per_second": 1083.2182459898079,
+          "cache_bytes": 0
+        },
+        "trials": [
+          {
+            "prefill_ms": 0.8035000646486878,
+            "ttft_ms": 0.8304000366479158,
+            "decode_ms": 9.955499903298914,
+            "inter_token_ms": 0.9050454457544468,
+            "tokens_per_second": 1112.563630926763,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.7748000789433718,
+            "ttft_ms": 0.8021000539883971,
+            "decode_ms": 9.22610005363822,
+            "inter_token_ms": 0.8387363685125654,
+            "tokens_per_second": 1196.6255032020947,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.9941000025719404,
+            "ttft_ms": 1.0327000636607409,
+            "decode_ms": 9.814299992285669,
+            "inter_token_ms": 0.892209090207788,
+            "tokens_per_second": 1106.2966661848136,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.7684000302106142,
+            "ttft_ms": 0.7955000037327409,
+            "decode_ms": 11.046000057831407,
+            "inter_token_ms": 1.0041818234392188,
+            "tokens_per_second": 1013.3851233046328,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8184999460354447,
+            "ttft_ms": 0.8455999195575714,
+            "decode_ms": 9.505000081844628,
+            "inter_token_ms": 0.8640909165313299,
+            "tokens_per_second": 1159.3530808237547,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.2272000312805176,
+            "ttft_ms": 1.256600022315979,
+            "decode_ms": 9.275199961848557,
+            "inter_token_ms": 0.843199996531687,
+            "tokens_per_second": 1139.4063709947993,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8044999558478594,
+            "ttft_ms": 0.8315999293699861,
+            "decode_ms": 10.666800080798566,
+            "inter_token_ms": 0.9697090982544151,
+            "tokens_per_second": 1043.6234597324724,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.9879000717774034,
+            "ttft_ms": 1.020899973809719,
+            "decode_ms": 11.453300132416189,
+            "inter_token_ms": 1.0412091029469261,
+            "tokens_per_second": 961.9855299588121,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.9604999795556068,
+            "ttft_ms": 0.9925999911502004,
+            "decode_ms": 11.62609993480146,
+            "inter_token_ms": 1.0569181758910418,
+            "tokens_per_second": 950.9695983276978,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8067999733611941,
+            "ttft_ms": 0.8355999598279595,
+            "decode_ms": 10.242499993182719,
+            "inter_token_ms": 0.9311363630166108,
+            "tokens_per_second": 1083.2182459898079,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.132400007918477,
+            "ttft_ms": 1.1771999998018146,
+            "decode_ms": 14.766799984499812,
+            "inter_token_ms": 1.3424363622272557,
+            "tokens_per_second": 752.6342205102317,
+            "cache_bytes": 0
+          }
+        ]
+      },
+      "cached": {
+        "median": {
+          "prefill_ms": 0.9910999797284603,
+          "ttft_ms": 1.0232999920845032,
+          "decode_ms": 8.653400000184774,
+          "inter_token_ms": 0.786672727289525,
+          "tokens_per_second": 1231.1985496685975,
+          "cache_bytes": 35840
+        },
+        "trials": [
+          {
+            "prefill_ms": 0.9845000458881259,
+            "ttft_ms": 1.0163000551983714,
+            "decode_ms": 9.773199912160635,
+            "inter_token_ms": 0.8884727192873304,
+            "tokens_per_second": 1112.1924126514728,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 1.0723000159487128,
+            "ttft_ms": 1.1053000343963504,
+            "decode_ms": 8.641300140880048,
+            "inter_token_ms": 0.7855727400800044,
+            "tokens_per_second": 1231.1985496685975,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 1.0109000140801072,
+            "ttft_ms": 1.0435000294819474,
+            "decode_ms": 8.653400000184774,
+            "inter_token_ms": 0.786672727289525,
+            "tokens_per_second": 1237.5088908091418,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 0.9910999797284603,
+            "ttft_ms": 1.0232999920845032,
+            "decode_ms": 8.636399987153709,
+            "inter_token_ms": 0.7851272715594281,
+            "tokens_per_second": 1242.274607471437,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 0.9545000502839684,
+            "ttft_ms": 0.9865999454632401,
+            "decode_ms": 9.71360004041344,
+            "inter_token_ms": 0.8830545491284945,
+            "tokens_per_second": 1121.4743664453881,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 0.8563000010326505,
+            "ttft_ms": 0.8843999821692705,
+            "decode_ms": 11.799899977631867,
+            "inter_token_ms": 1.0727181797847152,
+            "tokens_per_second": 946.0514208927723,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 1.1029000161215663,
+            "ttft_ms": 1.1433999752625823,
+            "decode_ms": 11.686599929817021,
+            "inter_token_ms": 1.062418175437911,
+            "tokens_per_second": 935.3078790942942,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 1.179700018838048,
+            "ttft_ms": 1.216100063174963,
+            "decode_ms": 10.425499989651144,
+            "inter_token_ms": 0.9477727263319221,
+            "tokens_per_second": 1030.7861415567947,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 1.254500006325543,
+            "ttft_ms": 1.29210005979985,
+            "decode_ms": 7.144299917854369,
+            "inter_token_ms": 0.6494818107140335,
+            "tokens_per_second": 1422.4076658035194,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 0.7722999434918165,
+            "ttft_ms": 0.7992999162524939,
+            "decode_ms": 8.23070015758276,
+            "inter_token_ms": 0.74824546887116,
+            "tokens_per_second": 1328.9036436190545,
+            "cache_bytes": 35840
+          },
+          {
+            "prefill_ms": 0.771900056861341,
+            "ttft_ms": 0.800000037997961,
+            "decode_ms": 7.101000053808093,
+            "inter_token_ms": 0.6455454594370994,
+            "tokens_per_second": 1518.7950715814982,
+            "cache_bytes": 35840
+          }
+        ]
+      }
+    },
+    "48": {
+      "uncached": {
+        "median": {
+          "prefill_ms": 0.8808999555185437,
+          "ttft_ms": 0.9090999374166131,
+          "decode_ms": 11.4946000976488,
+          "inter_token_ms": 1.0449636452408,
+          "tokens_per_second": 960.0691201381974,
+          "cache_bytes": 0
+        },
+        "trials": [
+          {
+            "prefill_ms": 1.296499976888299,
+            "ttft_ms": 1.3359999284148216,
+            "decode_ms": 12.019300134852529,
+            "inter_token_ms": 1.092663648622957,
+            "tokens_per_second": 898.5196845561718,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8688999805599451,
+            "ttft_ms": 0.8965999586507678,
+            "decode_ms": 11.602500104345381,
+            "inter_token_ms": 1.054772736758671,
+            "tokens_per_second": 960.0691201381974,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8749000262469053,
+            "ttft_ms": 0.9022000012919307,
+            "decode_ms": 10.934600024484098,
+            "inter_token_ms": 0.9940545476803725,
+            "tokens_per_second": 1013.7875079302332,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8808999555185437,
+            "ttft_ms": 0.9090999374166131,
+            "decode_ms": 10.006899945437908,
+            "inter_token_ms": 0.9097181768579916,
+            "tokens_per_second": 1099.303786073513,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8765000384300947,
+            "ttft_ms": 0.9042000165209174,
+            "decode_ms": 12.88110006134957,
+            "inter_token_ms": 1.1710090964863247,
+            "tokens_per_second": 870.492476203951,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.1046999134123325,
+            "ttft_ms": 1.1401999508962035,
+            "decode_ms": 13.684599893167615,
+            "inter_token_ms": 1.2440545357425103,
+            "tokens_per_second": 809.4544362300493,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.1129999766126275,
+            "ttft_ms": 1.1458999942988157,
+            "decode_ms": 11.4946000976488,
+            "inter_token_ms": 1.0449636452408,
+            "tokens_per_second": 949.3295291097198,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8540999842807651,
+            "ttft_ms": 0.8812999585643411,
+            "decode_ms": 10.853099985979497,
+            "inter_token_ms": 0.9866454532708634,
+            "tokens_per_second": 1022.6343108051007,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.9153001010417938,
+            "ttft_ms": 0.9434000821784139,
+            "decode_ms": 12.373099918477237,
+            "inter_token_ms": 1.1248272653161124,
+            "tokens_per_second": 901.137686284622,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 1.1457999935373664,
+            "ttft_ms": 1.1749999830499291,
+            "decode_ms": 10.13710000552237,
+            "inter_token_ms": 0.9215545459565792,
+            "tokens_per_second": 1060.8109910735081,
+            "cache_bytes": 0
+          },
+          {
+            "prefill_ms": 0.8279000176116824,
+            "ttft_ms": 0.8550999918952584,
+            "decode_ms": 10.445699910633266,
+            "inter_token_ms": 0.9496090827848424,
+            "tokens_per_second": 1061.8717350543507,
+            "cache_bytes": 0
+          }
+        ]
+      },
+      "cached": {
+        "median": {
+          "prefill_ms": 0.987800071015954,
+          "ttft_ms": 1.0163000551983714,
+          "decode_ms": 7.950100000016391,
+          "inter_token_ms": 0.7227363636378538,
+          "tokens_per_second": 1362.9239280887934,
+          "cache_bytes": 60416
+        },
+        "trials": [
+          {
+            "prefill_ms": 0.9498000144958496,
+            "ttft_ms": 0.9774001082405448,
+            "decode_ms": 8.853100007399917,
+            "inter_token_ms": 0.8048272733999924,
+            "tokens_per_second": 1220.690693132472,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 1.0775999398902059,
+            "ttft_ms": 1.1099999537691474,
+            "decode_ms": 8.816300076432526,
+            "inter_token_ms": 0.8014818251302297,
+            "tokens_per_second": 1208.9096605471227,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 0.8502999553456903,
+            "ttft_ms": 0.8771999273449183,
+            "decode_ms": 6.948299938812852,
+            "inter_token_ms": 0.6316636308011684,
+            "tokens_per_second": 1533.4483681860775,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 1.021200092509389,
+            "ttft_ms": 1.05640001129359,
+            "decode_ms": 8.717200020328164,
+            "inter_token_ms": 0.7924727291207422,
+            "tokens_per_second": 1227.7973276146859,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 1.0964000830426812,
+            "ttft_ms": 1.1293001007288694,
+            "decode_ms": 8.738899952732027,
+            "inter_token_ms": 0.7944454502483661,
+            "tokens_per_second": 1216.0272324223358,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 0.987800071015954,
+            "ttft_ms": 1.0163000551983714,
+            "decode_ms": 7.005099905654788,
+            "inter_token_ms": 0.6368272641504352,
+            "tokens_per_second": 1495.9982121030748,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 0.8471000473946333,
+            "ttft_ms": 0.8743000216782093,
+            "decode_ms": 7.859799894504249,
+            "inter_token_ms": 0.71452726313675,
+            "tokens_per_second": 1373.9252029584081,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 0.8481000550091267,
+            "ttft_ms": 0.8755000308156013,
+            "decode_ms": 6.796000059694052,
+            "inter_token_ms": 0.6178181872449138,
+            "tokens_per_second": 1564.231227064065,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 0.8271000115200877,
+            "ttft_ms": 0.8544999873265624,
+            "decode_ms": 7.950100000016391,
+            "inter_token_ms": 0.7227363636378538,
+            "tokens_per_second": 1362.9239280887934,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 1.2110000243410468,
+            "ttft_ms": 1.24739995226264,
+            "decode_ms": 8.996699936687946,
+            "inter_token_ms": 0.817881812426177,
+            "tokens_per_second": 1171.4059927259543,
+            "cache_bytes": 60416
+          },
+          {
+            "prefill_ms": 1.2697998899966478,
+            "ttft_ms": 1.2984999921172857,
+            "decode_ms": 7.425599964335561,
+            "inter_token_ms": 0.6750545422123237,
+            "tokens_per_second": 1375.500058447188,
+            "cache_bytes": 60416
+          }
+        ]
+      }
+    }
+  },
+  "samples": {
+    "greedy": {
+      "outputs": [
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin",
+        "log 000: relay reading 60, limit 42. alert=n.\nin"
+      ],
+      "distinct": 1,
+      "median_tokens_per_second": 1008.0068771540114
+    },
+    "temperature": {
+      "outputs": [
+        "log 000: valve reading 32, limit 75. alert=n.\nin",
+        "log 000: pump reading 42, limit 44. alert=n.\nins",
+        "log 000: valve reading 44, limit 61. alert=n.\nin",
+        "log 000: relay reading 43, limit 68. alert=n.\nin",
+        "log 000: relay reading 64, limit 52. alert=n.\nin",
+        "log 000: relay reading 85, limit 42. alert=n.\nin",
+        "log 000: motor reading 26, limit 66. alert=y.\nin",
+        "log 000: motor reading 78, limit 61. alert=n.\nin"
+      ],
+      "distinct": 8,
+      "median_tokens_per_second": 949.4626887332333
+    },
+    "top-k": {
+      "outputs": [
+        "log 000: valve reading 61, limit 74. alert=n.\nin",
+        "log 000: pump reading 42, limit 46. alert=n.\nins",
+        "log 000: valve reading 41, limit 61. alert=n.\nin",
+        "log 000: relay reading 43, limit 62. alert=n.\nin",
+        "log 000: relay reading 68, limit 71. alert=n.\nin",
+        "log 000: relay reading 73, limit 42. alert=y.\nin",
+        "log 000: motor reading 26, limit 62. alert=y.\nin",
+        "log 000: motor reading 76, limit 61. alert=n.\nin"
+      ],
+      "distinct": 8,
+      "median_tokens_per_second": 953.5252899923485
+    },
+    "top-p": {
+      "outputs": [
+        "log 000: valve reading 61, limit 75. alert=n.\nin",
+        "log 000: pump reading 42, limit 44. alert=n.\nins",
+        "log 000: valve reading 44, limit 61. alert=n.\nin",
+        "log 000: relay reading 43, limit 62. alert=n.\nin",
+        "log 000: relay reading 64, limit 52. alert=n.\nin",
+        "log 000: relay reading 85, limit 42. alert=n.\nin",
+        "log 000: motor reading 26, limit 66. alert=n.\nin",
+        "log 000: motor reading 78, limit 61. alert=n.\nin"
+      ],
+      "distinct": 8,
+      "median_tokens_per_second": 989.4220780570629
+    }
+  },
+  "adaptation": {
+    "dataset": "Instrument Alert v1",
+    "steps": 160,
+    "lr": 0.003,
+    "batch_size": 16,
+    "splits": {
+      "train": {
+        "examples": 256,
+        "sha256": "5ab887786e7b2dda199ec2dafc7a30d06641573071abbe0c38c62cf42a8b011c"
+      },
+      "validation": {
+        "examples": 64,
+        "sha256": "08a1d43334e3e1a8a1a5aa318fc00f501e84083343dd8bdf7f8a69331971c49d"
+      },
+      "test": {
+        "examples": 96,
+        "sha256": "34e5b64a92ef827a42f81068b14545995d64e23cbbcf5c3d5e65e231ea824e69"
+      }
+    },
+    "models": {
+      "0": {
+        "parameters": 109056,
+        "trainable": 0,
+        "trainable_ratio": 0.0,
+        "validation": {
+          "loss": 0.5058752596378326,
+          "perplexity": 1.6584364478838616,
+          "tokens": 64,
+          "accuracy": 0.96875,
+          "exact_match": 0.96875,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ]
+          ]
+        },
+        "test": {
+          "loss": 0.5949622988700867,
+          "perplexity": 1.812962592933446,
+          "tokens": 96,
+          "accuracy": 0.6145833333333334,
+          "exact_match": 0.6145833333333334,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ]
+          ]
+        }
+      },
+      "2": {
+        "parameters": 110080,
+        "trainable": 1024,
+        "trainable_ratio": 0.009302325581395349,
+        "history": [
+          {
+            "step": 20,
+            "train_loss": 0.7118329554796219,
+            "training_loss_sum": 227.786545753479,
+            "interval_tokens": 320,
+            "gradient_norm": 0.6530401706695557,
+            "tokens": 320,
+            "validation": {
+              "loss": 0.580108106136322,
+              "perplexity": 1.7862315229011796,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 40,
+            "train_loss": 0.16954791098833083,
+            "training_loss_sum": 54.25533151626587,
+            "interval_tokens": 320,
+            "gradient_norm": 0.12162888795137405,
+            "tokens": 640,
+            "validation": {
+              "loss": 0.5184068977832794,
+              "perplexity": 1.6793501410603269,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 60,
+            "train_loss": 0.039758848305791614,
+            "training_loss_sum": 12.722831457853317,
+            "interval_tokens": 320,
+            "gradient_norm": 0.08483713865280151,
+            "tokens": 960,
+            "validation": {
+              "loss": 0.5350614786148071,
+              "perplexity": 1.7075532170338192,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 80,
+            "train_loss": 0.025386345386505128,
+            "training_loss_sum": 8.12363052368164,
+            "interval_tokens": 320,
+            "gradient_norm": 0.03508419916033745,
+            "tokens": 1280,
+            "validation": {
+              "loss": 0.5243088901042938,
+              "perplexity": 1.6892909591570768,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 100,
+            "train_loss": 0.01796180196106434,
+            "training_loss_sum": 5.747776627540588,
+            "interval_tokens": 320,
+            "gradient_norm": 0.024520235136151314,
+            "tokens": 1600,
+            "validation": {
+              "loss": 0.5263701677322388,
+              "perplexity": 1.6927766480703794,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 120,
+            "train_loss": 0.014410895388573408,
+            "training_loss_sum": 4.611486524343491,
+            "interval_tokens": 320,
+            "gradient_norm": 0.01956726238131523,
+            "tokens": 1920,
+            "validation": {
+              "loss": 0.5260637998580933,
+              "perplexity": 1.6922581151222813,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 140,
+            "train_loss": 0.011954940669238568,
+            "training_loss_sum": 3.8255810141563416,
+            "interval_tokens": 320,
+            "gradient_norm": 0.01387051586061716,
+            "tokens": 2240,
+            "validation": {
+              "loss": 0.5232128798961639,
+              "perplexity": 1.6874404932713272,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 160,
+            "train_loss": 0.010359389521181584,
+            "training_loss_sum": 3.3150046467781067,
+            "interval_tokens": 320,
+            "gradient_norm": 0.011787889525294304,
+            "tokens": 2560,
+            "validation": {
+              "loss": 0.5232742130756378,
+              "perplexity": 1.6875439925358895,
+              "tokens": 64
+            }
+          }
+        ],
+        "train_step_seconds": 1.2975049001397565,
+        "tokens_per_second": 1973.0175968693898,
+        "checkpoint_bytes": 472684,
+        "process_peak_rss_bytes": 325853184,
+        "wall_seconds": 1.442059800028801,
+        "adapter_bytes": 6567,
+        "validation": {
+          "loss": 0.5232742130756378,
+          "perplexity": 1.6875439925358895,
+          "tokens": 64,
+          "accuracy": 0.90625,
+          "exact_match": 0.90625,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ]
+          ]
+        },
+        "test": {
+          "loss": 0.2960878113905589,
+          "perplexity": 1.3445882218097382,
+          "tokens": 96,
+          "accuracy": 0.9583333333333334,
+          "exact_match": 0.9583333333333334,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "y",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "y",
+              "y"
+            ]
+          ]
+        }
+      },
+      "8": {
+        "parameters": 113152,
+        "trainable": 4096,
+        "trainable_ratio": 0.03619909502262444,
+        "history": [
+          {
+            "step": 20,
+            "train_loss": 0.40676390938460827,
+            "training_loss_sum": 130.16445100307465,
+            "interval_tokens": 320,
+            "gradient_norm": 0.4360158145427704,
+            "tokens": 320,
+            "validation": {
+              "loss": 0.5515613853931427,
+              "perplexity": 1.7359614076820242,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 40,
+            "train_loss": 0.032428056187927726,
+            "training_loss_sum": 10.376977980136871,
+            "interval_tokens": 320,
+            "gradient_norm": 0.03763127699494362,
+            "tokens": 640,
+            "validation": {
+              "loss": 0.7255926430225372,
+              "perplexity": 2.0659551111113044,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 60,
+            "train_loss": 0.014432910736650229,
+            "training_loss_sum": 4.618531435728073,
+            "interval_tokens": 320,
+            "gradient_norm": 0.018609844148159027,
+            "tokens": 960,
+            "validation": {
+              "loss": 0.7074368596076965,
+              "perplexity": 2.028784529134033,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 80,
+            "train_loss": 0.010465233074501156,
+            "training_loss_sum": 3.34887458384037,
+            "interval_tokens": 320,
+            "gradient_norm": 0.009777483530342579,
+            "tokens": 1280,
+            "validation": {
+              "loss": 0.6795907020568848,
+              "perplexity": 1.973069993448872,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 100,
+            "train_loss": 0.008663328271359206,
+            "training_loss_sum": 2.7722650468349457,
+            "interval_tokens": 320,
+            "gradient_norm": 0.007845168933272362,
+            "tokens": 1600,
+            "validation": {
+              "loss": 0.6555240452289581,
+              "perplexity": 1.926151643518434,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 120,
+            "train_loss": 0.007901966059580445,
+            "training_loss_sum": 2.5286291390657425,
+            "interval_tokens": 320,
+            "gradient_norm": 0.006294902879744768,
+            "tokens": 1920,
+            "validation": {
+              "loss": 0.6399039030075073,
+              "perplexity": 1.8962986419525012,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 140,
+            "train_loss": 0.00736202581319958,
+            "training_loss_sum": 2.3558482602238655,
+            "interval_tokens": 320,
+            "gradient_norm": 0.006410970818251371,
+            "tokens": 2240,
+            "validation": {
+              "loss": 0.6322903633117676,
+              "perplexity": 1.881915918161939,
+              "tokens": 64
+            }
+          },
+          {
+            "step": 160,
+            "train_loss": 0.006941608060151339,
+            "training_loss_sum": 2.2213145792484283,
+            "interval_tokens": 320,
+            "gradient_norm": 0.0037957255262881517,
+            "tokens": 2560,
+            "validation": {
+              "loss": 0.6320120990276337,
+              "perplexity": 1.8813923210287407,
+              "tokens": 64
+            }
+          }
+        ],
+        "train_step_seconds": 1.3020270013948902,
+        "tokens_per_second": 1966.16506205894,
+        "checkpoint_bytes": 509548,
+        "process_peak_rss_bytes": 325853184,
+        "wall_seconds": 1.4593252999475226,
+        "adapter_bytes": 18855,
+        "validation": {
+          "loss": 0.6320120990276337,
+          "perplexity": 1.8813923210287407,
+          "tokens": 64,
+          "accuracy": 0.5,
+          "exact_match": 0.5,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ]
+          ]
+        },
+        "test": {
+          "loss": 0.8876419266064962,
+          "perplexity": 2.4293942018125105,
+          "tokens": 96,
+          "accuracy": 0.5,
+          "exact_match": 0.5,
+          "valid_label_rate": 1.0,
+          "predictions": [
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "y"
+            ],
+            [
+              "n",
+              "n"
+            ],
+            [
+              "n",
+              "y"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
