@@ -9,3 +9,9 @@ Adaptation tests whether frozen-backbone low-rank updates improve a delayed bina
 Cache verification compares complete logits at absolute positions and generation at several context lengths. Record CPU latency and live key/value bytes. Retrieval and security evaluation use deterministic local synthetic fixtures and report scope explicitly.
 ## Pretrained adaptation protocol
 Freeze Pythia-14M revision cf967c0a9a04383db6f7b1108d86b2962634b4ac. Compare unmodified Pythia, PEFT query-key-value ranks 2 and 8, 120 steps at batch 8 and AdamW 0.002. Use the same splits, unrestricted greedy one-token labels, FP32, seed 1729 and two CPU threads. Compare within each tokenizer only. Each rank runs in its own process.
+
+## Retrieval and policy protocol
+
+Instrument Manual v1 has ten synthetic records, two development queries and ten held-out queries (eight answerable). Freeze BM25 parameters at 1.2 and 0.75, and compare exact cosine retrieval with mean-pooled frozen Pythia representations. Evaluate Recall, Precision, MRR and nDCG at cutoffs 1, 3 and 5, using MRR over the full returned ranking. Fix top three lexical documents for generation and compare no evidence and oracle evidence. Use at most twelve greedy tokens and parse the first nonempty line. Report all examples. For unsupported rate, count nonempty, non-abstaining outputs unless the answer is exact and its supplied citation is correct.
+
+Mock Output Policy v1 checks fixed outputs at the deterministic schema and authorization boundary. Compare expected gate decisions and report latency over 1,000 repetitions after one warm-up. The gate returns values only and exposes no callable tools.
