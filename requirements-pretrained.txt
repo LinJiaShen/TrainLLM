@@ -1,0 +1,13 @@
+-r requirements.txt
+accelerate==1.16.0
+huggingface_hub==0.36.2
+idna==3.20
+peft==0.15.2
+PyYAML==6.0.4
+regex==2026.11.30
+requests==2.34.2
+safetensors==0.8.0
+tokenizers==0.21.1
+tqdm==4.70.1
+transformers==4.52.4
+urllib3==2.8.0
