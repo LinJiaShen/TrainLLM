@@ -1,6 +1,6 @@
 # Reproduction
 
-Use Python 3.12.4 in a virtual environment. Activate it according to your platform and run these commands from the repository root.
+The first block contains offline verification followed by the full Phase I CPU run. The three-step smoke command alone is sufficient for a quick check. Use Python 3.12.4 in a virtual environment. Activate it according to your platform and run these commands from the repository root.
 
 ```sh
 python -m pip install -r requirements.txt

@@ -1,6 +1,6 @@
 # Phase II reproduction
 
-Run from the TrainLLM checkout with Python 3.12.4. Use the existing Phase I CPU environment, or create a separate environment and install `requirements-pretrained.txt`. The archived evidence is under `experiments/phase2`. All commands write fresh results and downloaded weights under ignored `runs/`.
+For an offline smoke check use the repository README. The commands below reproduce the complete Phase II study, with separate CPU, pretrained and CUDA requirements. Run from the TrainLLM checkout with Python 3.12.4. Use the existing Phase I CPU environment, or create a separate environment and install `requirements-pretrained.txt`. The archived evidence is under `experiments/phase2`. All commands write fresh results and downloaded weights under ignored `runs/`.
 
 ```powershell
 python -m pip install -r requirements-pretrained.txt
@@ -15,7 +15,7 @@ python -m trainllm.phase2.accelerator --device cpu
 python -m trainllm.phase2.cache --device cpu --base runs/phase2/phase1-replay-checkpoints/decoder.pt
 ```
 
-The measured generalization and cache commands used the original local Phase I decoder at `runs/research/decoder.pt`, their default path. The reproduction checkpoint has identical measured Phase I test perplexities. Run the original Pythia adaptation commands to recover adapters under `runs/pretrained` if they are absent. The model repositories are ungated and pinned to immutable revisions. Set the optional Hugging Face environment variable below to use ordinary HTTPS downloads.
+The measured generalization and cache commands used the original local Phase I decoder at `runs/research/decoder.pt`, their default path. The Phase I replay reproduced all three measured test perplexities exactly. Checkpoint identity was not checked. Run the original Pythia adaptation commands to recover adapters under `runs/pretrained` if they are absent. The model repositories are ungated and pinned to immutable revisions. Set the optional Hugging Face environment variable below to use ordinary HTTPS downloads.
 
 ```powershell
 $env:HF_HUB_DISABLE_XET = '1'

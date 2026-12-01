@@ -13,7 +13,9 @@ jobs:
           cache: pip
       - run: python -m pip install -r requirements.txt
       - run: python -m pip install --no-build-isolation -e .
+      - run: python -m pip check
       - run: python -m pytest -q
       - run: python -m trainllm.study --mode smoke --steps 3
       - run: python -m trainllm.verify runs/metrics.json
       - run: python -m trainllm.verify experiments/manifests/index.json --manifest
+      - run: python -m trainllm.verify experiments/phase2/manifest.json --manifest

@@ -1,6 +1,6 @@
-# Local publication candidate
+# Phase I delivery report
 
-The original public revision was `139870db6cf83d2ce91077fd4369f61f4ce07ff1`. The development branch is `research/llm-lab` and preserves all six historical commits. The final candidate revision is the branch HEAD. [Environment audit](environment.md) · [Experiment protocol](protocol.md) · [Reproduction commands](reproduction.md) · [Evidence manifest](../experiments/manifests/index.json).
+The original public revision was `139870db6cf83d2ce91077fd4369f61f4ce07ff1`. The development branch is `research/llm-lab` and preserves all six historical commits. The frozen Phase I revision is `27a1ac4f70cf3628249ef192ba383b6a21883982`. [Environment audit](environment.md) · [Experiment protocol](protocol.md) · [Reproduction commands](reproduction.md) · [Evidence manifest](../experiments/manifests/index.json).
 
 ## Training
 
@@ -55,5 +55,5 @@ The separate deterministic schema, allowlist and authorization gate accepted 2/2
 - Main result manifests and all seven figures are checked in. Figures cover architecture and causal mask, learning curves, capacity and throughput, KV cache, LoRA, retrieval, and policy decisions with answer latency.
 - Candidate history, paths and content were reviewed for credentials, private materials and large binaries. Training checkpoints and model files are ignored. Owner study notes live outside the checkout.
 - PyTorch and the other installed packages remain external dependencies. No third-party code, model checkpoint or external dataset is vendored. Original synthetic generators supply the three datasets. Pythia-14M's model card declares Apache-2.0. The same immutable revision pins its tokenizer. [Pythia-14M model card](https://huggingface.co/EleutherAI/pythia-14m).
-- Existing history had no source license. Owner verification and approval of repository-wide redistribution terms remain open. Hosted GitHub Actions have yet to run. The candidate is local.
+- The Phase I candidate was verified locally. See the [release license and attribution](attribution.md) and [hosted CPU checks](https://github.com/LinJiaShen/TrainLLM/actions/workflows/cpu.yml) for the integrated release.
 - [Negative results and deferred features](limitations.md).
